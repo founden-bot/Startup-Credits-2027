@@ -1,0 +1,14 @@
+title: Startup Credits 2027
+description: "Startup credits you can apply for in 2027: AWS, Google Cloud, Azure, AI APIs, databases and software, with who can get them and the day each was last checked."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Startup-Credits-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - update.py
