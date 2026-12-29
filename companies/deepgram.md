@@ -5,14 +5,14 @@ description: "Deepgram for startups in 2027: Up to $100k Deepgram credits to bui
 
 # Deepgram startup credits, 2027
 
-**Checked Dec 28, 2026.**
+**Checked Dec 29, 2026.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
 | Deepgram | [Deepgram Startup Program](https://startupperks.co/programs/deepgram-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $100k Deepgram credits to build with Deepgram's powerful STT, TTS, voice agent capabilities.<br>Without investors: $1,000 in credits | Voice AI teams live or launching within six months | Dec 28, 2026 |
-| Deepgram | [Deepgram Free credit](https://startupperks.co/programs/deepgram-free-credits?utm_source=github&utm_medium=startup-credits-list) | $200 in free credit | Any new customer | Nov 1, 2026 |
+| Deepgram | [Deepgram Free credit](https://startupperks.co/programs/deepgram-free-credits?utm_source=github&utm_medium=startup-credits-list) | $200 in free credit | Any new customer | Dec 29, 2026 |
 
 ## How much credit does the Deepgram Startup Program provide?
 

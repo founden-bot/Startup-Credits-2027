@@ -11,7 +11,7 @@ description: "6 credit offers for business software in 2027, from Bubble, ClickU
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| Bubble | [Bubble via Microsoft for Startups](https://startupperks.co/programs/bubble-bubble-via-microsoft-for-startups?utm_source=github&utm_medium=startup-credits-list) | $3,000 of Bubble credits valid for six months | Startups referred by a partner of the program | Oct 28, 2026 |
+| Bubble | [Bubble via Microsoft for Startups](https://startupperks.co/programs/bubble-bubble-via-microsoft-for-startups?utm_source=github&utm_medium=startup-credits-list) | $3,000 in Bubble credits | Startups referred by a partner of the program | Dec 29, 2026 |
 | ClickUp | [ClickUp for Startups](https://startupperks.co/programs/clickup-for-startups?utm_source=github&utm_medium=startup-credits-list) | $3,000 in ClickUp credit with an upgraded Enterprise workspace | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | Quartzy | [Quartzy New Subscriber Program](https://startupperks.co/programs/quartzy-quartzy-new-subscriber-program?utm_source=github&utm_medium=startup-credits-list) | Up to $3,000 in Shop credit | Any new customer | Dec 29, 2026 |
 | Airtable | [Airtable for Startups](https://startupperks.co/programs/airtable-for-startups?utm_source=github&utm_medium=startup-credits-list) | $500 in free credit | Any startup | Nov 14, 2026 |

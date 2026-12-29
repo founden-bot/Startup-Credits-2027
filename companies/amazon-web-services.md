@@ -5,7 +5,7 @@ description: "AWS (Amazon Web Services) for startups in 2027: Up to $200,000 USD
 
 # AWS (Amazon Web Services) startup credits, 2027
 
-**Checked Dec 28, 2026.**
+**Checked Dec 29, 2026.**
 
 [All startup credits](../README.md)
 
@@ -13,9 +13,9 @@ description: "AWS (Amazon Web Services) for startups in 2027: Up to $200,000 USD
 |---|---|---|---|---|
 | Amazon Web Services | [AWS Activate Portfolio](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) | Up to $200,000 USD in Activate Credits | Pre-Series B teams with an Activate Provider Org ID | Dec 28, 2026 |
 | Amazon Web Services | [AWS Activate Founders](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 USD in Activate Credits<br>Without investors: $1,000 in starting AWS credits | Self-funded startups without an Activate provider | Dec 28, 2026 |
-| Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Oct 28, 2026 |
-| Amazon Web Services | [Amazon SES free tier credits](https://startupperks.co/programs/amazon-ses-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in AWS Free Tier credits | Any new customer | Oct 22, 2026 |
-| Amazon Web Services | [AWS Free Tier Credits](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in credits over 6 months | Any new customer | Oct 27, 2026 |
+| Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Dec 29, 2026 |
+| Amazon Web Services | [Amazon SES free tier credits](https://startupperks.co/programs/amazon-ses-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in AWS Free Tier credits | Any new customer | Dec 29, 2026 |
+| Amazon Web Services | [AWS Free Tier Credits](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in credits for 6 months | Any new customer | Dec 29, 2026 |
 
 ## How much are AWS Activate Portfolio credits?
 
@@ -43,13 +43,13 @@ Use Apply now on AWS's credits page: create an AWS Builder ID, complete your Act
 
 ## How much credit does the AWS Free Tier give new accounts?
 
-Up to $200 in total. AWS's page says "you get $100 in credits immediately" when you create a new account, and "you can earn up to $100 more" by exploring key services, which it describes as "up to $200 over 6 months" on the Free plan. New customers on the Paid plan are eligible for the same credits. [Amazon Web Services: how to get it](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) (checked Oct 27, 2026).
+Up to $200 in total. AWS's page says "you get $100 in credits immediately" when you create a new account, and "you can earn up to $100 more" by exploring key services, which it describes as "up to $200 over 6 months" on the Free plan. New customers on the Paid plan are eligible for the same credits. [Amazon Web Services: how to get it](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) (checked Dec 29, 2026).
 
 ## Who qualifies for the AWS Free Tier credits, and how do I claim them?
 
-Only new AWS customers: "You would be ineligible for the Free plan or Free Tier credits if you have an existing AWS account or have previously had one." To claim, create an AWS account and pick a plan. AWS says a payment method "isn't required to sign up for most new customers", though it may ask for one to verify your identity. [Amazon Web Services: how to get it](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) (checked Oct 27, 2026).
+Only new AWS customers: "You would be ineligible for the Free plan or Free Tier credits if you have an existing AWS account or have previously had one." To claim, create an AWS account and pick a plan. AWS says a payment method "isn't required to sign up for most new customers", though it may ask for one to verify your identity. [Amazon Web Services: how to get it](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) (checked Dec 29, 2026).
 
 ## Is there an AWS promo code or coupon for the Free Tier credits?
 
-No code is needed: the $100 arrives when you create the account. AWS does issue promotional credit codes for other offers, and its terms say "Promotional Credit may not be purchased for cash, and we and our affiliates do not sell Promotional Credit." Credit that is sold is void: "Promotional Credit is void if sold for cash or other consideration." [Amazon Web Services: how to get it](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) (checked Oct 27, 2026).
+No code is needed: the $100 arrives when you create the account. AWS does issue promotional credit codes for other offers, and its terms say "Promotional Credit may not be purchased for cash, and we and our affiliates do not sell Promotional Credit." Credit that is sold is void: "Promotional Credit is void if sold for cash or other consideration." [Amazon Web Services: how to get it](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) (checked Dec 29, 2026).
 

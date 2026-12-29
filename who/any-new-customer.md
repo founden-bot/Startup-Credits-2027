@@ -1,11 +1,11 @@
 ---
 title: "Free credit for any new account, 2027"
-description: "52 companies that give every new account free credit, startup or not."
+description: "53 companies that give every new account free credit, startup or not."
 ---
 
 # Free credit for any new account, 2027
 
-**52 offers for any new account. You do not have to be a startup. Updated Dec 29, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**53 offers for any new account. You do not have to be a startup. Updated Dec 29, 2026. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 
@@ -32,22 +32,22 @@ description: "52 companies that give every new account free credit, startup or n
 | OpenAI | [OpenAI API credits for ChatGPT subscribers](https://startupperks.co/programs/openai-api-credits-chatgpt-subscribers?utm_source=github&utm_medium=startup-credits-list) | Up to $500 per monthly billing period | Any new customer | Dec 28, 2026 |
 | Runpod | [Runpod bonus credit for new accounts](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) | $5-$500 bonus credits for non-European customers; fixed $5 bonus for European customers | Any new customer | Dec 29, 2026 |
 | Cockroach Labs | [CockroachDB Cloud free trial credits](https://startupperks.co/programs/cockroachdb-for-startups?utm_source=github&utm_medium=startup-credits-list) | $400 in free credits | Any new customer | Dec 27, 2026 |
-| Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Oct 28, 2026 |
+| Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Dec 29, 2026 |
 | Cancer Genomics Cloud | [CGC Free Cloud Credits](https://startupperks.co/programs/cancer-genomics-cloud-cgc-free-cloud-credits?utm_source=github&utm_medium=startup-credits-list) | $300 in cloud credits; up to $1,000 in credits for a collaborative project | Any new customer | Dec 29, 2026 |
-| Google Cloud | [Google Cloud Free Trial](https://startupperks.co/programs/google-cloud-free-trial-credit?utm_source=github&utm_medium=startup-credits-list) | $300 in credit for 90 days | Any new customer | Nov 20, 2026 |
-| Oracle Cloud | [Oracle Cloud Free Trial Credit](https://startupperks.co/programs/oracle-cloud-free-trial-credit?utm_source=github&utm_medium=startup-credits-list) | US$300 of free credit for 30 days | Any new customer | Oct 27, 2026 |
+| Google Cloud | [Google Cloud Free Trial](https://startupperks.co/programs/google-cloud-free-trial-credit?utm_source=github&utm_medium=startup-credits-list) | $300 in credit for 90 days | Any new customer | Dec 29, 2026 |
+| Oracle Cloud | [Oracle Cloud Free Trial Credit](https://startupperks.co/programs/oracle-cloud-free-trial-credit?utm_source=github&utm_medium=startup-credits-list) | $300 in credit for 30 days | Any new customer | Dec 29, 2026 |
 | Vultr | [Vultr New Customer Credit](https://startupperks.co/programs/vultr-new-customer-credit?utm_source=github&utm_medium=startup-credits-list) | Up to $300 free credit with a promo code | Any new customer | Dec 27, 2026 |
-| Alibaba Cloud | [Alibaba Cloud $200 New User Credit](https://startupperks.co/programs/alibaba-cloud-new-user-200-credit?utm_source=github&utm_medium=startup-credits-list) | $200 in credit for 60 days | Any new customer | Nov 22, 2026 |
-| Amazon Web Services | [Amazon SES free tier credits](https://startupperks.co/programs/amazon-ses-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in AWS Free Tier credits | Any new customer | Oct 22, 2026 |
-| Amazon Web Services | [AWS Free Tier Credits](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in credits over 6 months | Any new customer | Oct 27, 2026 |
-| Daytona | [Daytona free compute](https://startupperks.co/programs/daytona-free-plan?utm_source=github&utm_medium=startup-credits-list) | $200 in free compute | Any new customer | Oct 29, 2026 |
-| Deepgram | [Deepgram Free credit](https://startupperks.co/programs/deepgram-free-credits?utm_source=github&utm_medium=startup-credits-list) | $200 in free credit | Any new customer | Nov 1, 2026 |
+| Alibaba Cloud | [Alibaba Cloud $200 New User Credit](https://startupperks.co/programs/alibaba-cloud-new-user-200-credit?utm_source=github&utm_medium=startup-credits-list) | $200 in credit for 60 days | Any new customer | Dec 29, 2026 |
+| Amazon Web Services | [Amazon SES free tier credits](https://startupperks.co/programs/amazon-ses-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in AWS Free Tier credits | Any new customer | Dec 29, 2026 |
+| Amazon Web Services | [AWS Free Tier Credits](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in credits for 6 months | Any new customer | Dec 29, 2026 |
+| Daytona | [Daytona free compute](https://startupperks.co/programs/daytona-free-plan?utm_source=github&utm_medium=startup-credits-list) | $200 in free compute | Any new customer | Dec 29, 2026 |
+| Deepgram | [Deepgram Free credit](https://startupperks.co/programs/deepgram-free-credits?utm_source=github&utm_medium=startup-credits-list) | $200 in free credit | Any new customer | Dec 29, 2026 |
 | IBM Cloud | [IBM Cloud New Account Credit](https://startupperks.co/programs/ibm-cloud-new-account-credit?utm_source=github&utm_medium=startup-credits-list) | USD 200 credit for 30 days | Any new customer | Dec 29, 2026 |
 | Microsoft | [Azure Free Account Credit](https://startupperks.co/programs/microsoft-azure-free-account-credit?utm_source=github&utm_medium=startup-credits-list) | $200 credit to use on Azure services within 30 days | Any new customer | Dec 29, 2026 |
 | VEXXHOST | [VEXXHOST Public Cloud Free Trial ($200 credit)](https://startupperks.co/programs/vexxhost-vexxhost-openstack-passport-200-credit?utm_source=github&utm_medium=startup-credits-list) | $200 in free credits | Any new customer | Dec 29, 2026 |
 | Cyfuture Cloud | [Free Cloud Credits](https://startupperks.co/programs/cyfuture-cloud-free-cloud-credits?utm_source=github&utm_medium=startup-credits-list) | $150 in free credits | Any new customer | Dec 29, 2026 |
 | Reducto | [Reducto Free Credits](https://startupperks.co/programs/reducto-reducto-free-credits?utm_source=github&utm_medium=startup-credits-list) | $150 in free usage | Any new customer | Dec 29, 2026 |
-| Temporal | [Temporal Cloud free credits](https://startupperks.co/programs/temporal-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free $150 credits for 90 days | Any new customer | Dec 28, 2026 |
+| Temporal | [Temporal Cloud free credits](https://startupperks.co/programs/temporal-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free $150 credits for 90 days | Any new customer | Dec 29, 2026 |
 | Unstructured | [Unstructured free pages](https://startupperks.co/programs/unstructured-free-credits?utm_source=github&utm_medium=startup-credits-list) | $150 in credit, one time | Any new customer | Dec 29, 2026 |
 | Databento | [Databento Free Credits](https://startupperks.co/programs/databento-databento-free-credits?utm_source=github&utm_medium=startup-credits-list) | $125 in free credits | Any new customer | Dec 29, 2026 |
 | Akamai (Linode) | [Akamai Cloud New User Credit](https://startupperks.co/programs/akamai-linode-new-user-credit?utm_source=github&utm_medium=startup-credits-list) | US$100 in credits | Any new customer | Dec 29, 2026 |
@@ -55,6 +55,7 @@ description: "52 companies that give every new account free credit, startup or n
 | EmberCloud | [EmberCloud for Startups](https://startupperks.co/programs/embercloud-for-startups?utm_source=github&utm_medium=startup-credits-list) | $100 in free API credits upon approval | Any new customer | Dec 29, 2026 |
 | Extend.ai | [Extend AI Pay As You Go](https://startupperks.co/programs/extend-ai-free-credits?utm_source=github&utm_medium=startup-credits-list) | 10k credits ($100) free | Any new customer | Dec 29, 2026 |
 | Goldsky | [Goldsky Free Credits](https://startupperks.co/programs/goldsky-goldsky-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in free credits | Any new customer | Dec 29, 2026 |
+| Indeed | [Indeed Sponsored Job credit](https://startupperks.co/programs/indeed-sponsored-job-credit?utm_source=github&utm_medium=startup-credits-list) | $100 credit on your first sponsored job | Any new customer | Dec 29, 2026 |
 | Kamatera | [Kamatera Free Trial](https://startupperks.co/programs/kamatera-kamatera-free-trial?utm_source=github&utm_medium=startup-credits-list) | Up to $100 in cloud services for 30 days | Any new customer | Dec 27, 2026 |
 | Speechmatics | [Speechmatics free credits](https://startupperks.co/programs/speechmatics-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in credits | Any new customer | Dec 29, 2026 |
 | Viktor | [Viktor free plan](https://startupperks.co/programs/viktor-free-plan?utm_source=github&utm_medium=startup-credits-list) | Up to $100 in credits | Any new customer | Dec 29, 2026 |

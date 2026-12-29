@@ -1,11 +1,11 @@
 ---
 title: "Startup credits for databases and data, 2027"
-description: "30 credit offers for databases and data in 2027, from Databricks, Neon (Databricks), Aiven, PingCAP (TiDB Cloud) and others."
+description: "29 credit offers for databases and data in 2027, from Databricks, Neon (Databricks), Aiven, PingCAP (TiDB Cloud) and others."
 ---
 
 # Startup credits for databases and data, 2027
 
-**30 offers, 20 of them without an investor. Updated Dec 29, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**29 offers, 19 of them without an investor. Updated Dec 29, 2026. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 
@@ -30,8 +30,7 @@ description: "30 credit offers for databases and data in 2027, from Databricks, 
 | SurrealDB | [SurrealDB Startup Programme](https://startupperks.co/programs/surrealdb-startup-programme?utm_source=github&utm_medium=startup-credits-list) | $5,000 in credits | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | Estuary | [Estuary for Startups](https://startupperks.co/programs/estuary-for-startups?utm_source=github&utm_medium=startup-credits-list) | $2,000 of free Estuary credits | Any startup | Dec 29, 2026 |
 | Cockroach Labs | [CockroachDB Cloud free trial credits](https://startupperks.co/programs/cockroachdb-for-startups?utm_source=github&utm_medium=startup-credits-list) | $400 in free credits | Any new customer | Dec 27, 2026 |
-| Aerospike | [Aerospike Cloud for Startups](https://startupperks.co/programs/aerospike-aerospike-cloud-for-startups?utm_source=github&utm_medium=startup-credits-list) | $300 in credits + 10% off public pricing + 1 day free support | Any startup | Nov 22, 2026 |
-| Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Oct 28, 2026 |
+| Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Dec 29, 2026 |
 | Cancer Genomics Cloud | [CGC Free Cloud Credits](https://startupperks.co/programs/cancer-genomics-cloud-cgc-free-cloud-credits?utm_source=github&utm_medium=startup-credits-list) | $300 in cloud credits; up to $1,000 in credits for a collaborative project | Any new customer | Dec 29, 2026 |
 | Databento | [Databento Free Credits](https://startupperks.co/programs/databento-databento-free-credits?utm_source=github&utm_medium=startup-credits-list) | $125 in free credits | Any new customer | Dec 29, 2026 |
 | Goldsky | [Goldsky Free Credits](https://startupperks.co/programs/goldsky-goldsky-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in free credits | Any new customer | Dec 29, 2026 |
