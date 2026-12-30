@@ -1,7 +1,7 @@
 {
  "source": "StartupPerks (https://startupperks.co)",
  "license": "CC BY 4.0",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "offers": [
   {
    "company": "Cloudflare",
@@ -45,7 +45,7 @@
    "conditions": "Founded within ten years. AWS account on the Paid Tier plan. An Activate Provider Org ID is required. New to Activate credits or requesting more than previously received.",
    "lasts": "Activate credits are valid up to 2 years from the date of issue; one-time enrollment.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -60,7 +60,7 @@
    "conditions": "Building an early product or MVP with at least $1M in VC funding or a recognized accelerator. The award is shared with Neon.",
    "lasts": "12 months from acceptance, then normal plan billing.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/databricks-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -90,7 +90,7 @@
    "conditions": "Software product owned by the company; privately held and for-profit; headquartered where Azure is available; no more than $350,000 in lifetime free Azure credits; not Series C or later; not an educational institution, government organization, consultancy or agency; not crypto mining. Business verification must be completed within 90 days of sign-up (or before usage reaches $200), and 5+ workloads reached within 180 days of verification, or the sponsorship is cancelled.",
    "lasts": "Credits must be activated within 90 days of accepting the program agreement. The first $200 lasts up to 90 days from sign-up and the $5,000 milestone up to 180 days; reaching $25,000 gives a one-time two-year period, and Investor Network startups get two years from approval. Unused credits do not carry forward and extensions are not available. The subscription converts to pay-as-you-go when credits run out or expire.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -105,7 +105,7 @@
    "conditions": "For early- to growth-stage startups building a product or service with AI at its core, with a working prototype, a production product or a clear technical roadmap. Funding is not a strict requirement, and startups outside the United States can apply. One grant per company. Not open to companies in countries under US export controls or sanctions.",
    "lasts": "Credits are valid for 12 months from the date of issuance; unused credits expire at the end of the 12-month program period.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/zoom-ai-launchpad?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -120,7 +120,7 @@
    "conditions": "Under 7 years old, working website, corporate email, and at least one of: paid employees beyond founders, active external users, or initial revenue. Prioritizes SaaS, media, gaming.",
    "lasts": "3-year program: credits year 1, discounts years 2-3.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/akamai-cloud-rise-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -135,7 +135,7 @@
    "conditions": "AI must be the core technology. Private company, typically under 5-10 years old, not a heavy cloud spender; live website or working prototype. AI Catalyst track skews APAC.",
    "lasts": "Validity varies by award. Confirm the date with your account manager.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/alibaba-cloud-startup-ai-catalyst-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -150,7 +150,7 @@
    "conditions": null,
    "lasts": "Credits are granted once and are not renewed. Their validity is set in the Incentive Credit Note you receive, and unused credits expire at the end of that period.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/azion-technologies-azion-scale-up-credit-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -165,7 +165,7 @@
    "conditions": "Proof of affiliation with a VC investor or one of Aiven's ecosystem partners, and external funding from pre-seed to Series B; a startup that has not raised can still apply through an accelerator, incubator or co-working space in Aiven's partner network. Startup 7 years old or younger, applying with a business email address.",
    "lasts": "Credits used over a 12-month period.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/aiven-cluster-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -180,7 +180,7 @@
    "conditions": "Typically under 7 years old, fewer than 100 employees, building a data-intensive product where object storage matters.",
    "lasts": "One-time credit award; Backblaze says credits last roughly 4x longer than hyperscaler storage credits.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/backblaze-flamethrower?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -195,7 +195,7 @@
    "conditions": "BytePlus expects startups in round D and before, with technical innovation capabilities and broad market prospects, in focus areas including artificial intelligence, enterprise services, e-commerce, mass consumption, Web3 and VR/AR. The page does not state whether the accelerator takes equity or how long the credits last.",
    "lasts": "The page does not say how long the credits are valid.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/byteplus-ai-startups-accelerator?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -210,23 +210,8 @@
    "conditions": "Pre-seed, seed or Series A with a VC or accelerator referral (must be in the Datadog partner network); company-domain email and real website.",
    "lasts": "Credits for 12 months.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/datadog-for-startups?utm_source=github&utm_medium=startup-credits-list"
-  },
-  {
-   "company": "Daytona",
-   "program": "Daytona Startup Program",
-   "offer": "Up to $100,000 in credits",
-   "offer_self_funded": "$10,000 in credits",
-   "who": "Startups building with Daytona sandboxes",
-   "needs_backing": false,
-   "category": "AI & ML",
-   "countries": [],
-   "conditions": null,
-   "lasts": "Ongoing",
-   "ends_on": null,
-   "checked": "2026-12-19",
-   "url": "https://startupperks.co/programs/daytona-daytona-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
    "company": "Deepgram",
@@ -240,7 +225,7 @@
    "conditions": "Must be an AI builder or early-stage startup, in production or launching within the next 6 months, and committed to actively building and engaging with the Deepgram community.",
    "lasts": "Credits must be used within 12 months; review within ~1 week, credits deposited 24-48h after acceptance.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/deepgram-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -275,7 +260,7 @@
    "conditions": "No prior Fly.io startup credits. Supply a business registration number if self-funded, or identify your VC or accelerator. A payment method is required.",
    "lasts": "One-time credits that expire one year after they are added to the organization.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/fly-io-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -290,7 +275,7 @@
    "conditions": "Designed for AI startups with a product at MVP stage or beyond, live users and traction, a scalable product, and venture backing or seeking investment. Applicants need a public company website, a company email domain matching it, and must be founded within 5 years of applying (10 years for AI startups).",
    "lasts": "While eligible",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/fpt-cloud-fpt-cloud-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -305,7 +290,7 @@
    "conditions": "Ideally under $10M raised and under 25 employees (soft guidelines, encouraged to apply otherwise). Must agree to be a reference customer.",
    "lasts": "12 months or until next funding round",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/grafana-labs-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -320,7 +305,7 @@
    "conditions": null,
    "lasts": "SPARK lasts 12 months. ACCELERATE lasts up to 24 months.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/ionos-ionos-cloud-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -335,7 +320,7 @@
    "conditions": "Application reviewed by Kong. Every Y Combinator-backed company is pre-qualified for the full $100K credits and 50% two-year discount.",
    "lasts": "Credits valid 12 months; 50% discount for 24 months; rolling applications",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/kong-kong-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -350,7 +335,7 @@
    "conditions": "Pre-seed through Series B AI startups may be a strong fit, PingCAP says, especially teams building AI agents, agentic SaaS, RAG or knowledge platforms, coding agents, sandboxes or AI infrastructure. PingCAP cites workloads running on AWS or Alibaba Cloud.",
    "lasts": "Each award is valid for one year from the date PingCAP issues it, unless the award email states a different date.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/pingcap-tidb-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -365,7 +350,7 @@
    "conditions": "You must be building a Gen-AI product, have a registered legal entity, have a public founders' profile and be ready to pass a simple KYC verification. Approval needs a short 15-minute call.",
    "lasts": "Two years. Storage and billable egress are priced at $10/TB.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/rabata-gen-ai-storage-grant?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -380,7 +365,7 @@
    "conditions": "New Render customers through Series A with less than $50M raised. Under four years old for Founder, Build and AI, or under five for Scale. Check investor enrollment for partner awards.",
    "lasts": "Use within one year of approval.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/render-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -410,7 +395,7 @@
    "conditions": "Must have secured recent Series A, B, C, D or E financing; share last 6 months of cloud compute invoices; agree to be a public reference.",
    "lasts": "One-time migration credits; the up-to-35% discount is a long-term rate.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -425,7 +410,7 @@
    "conditions": "Must be in a current or any previous Y Combinator batch, have raised under $5M total, and be a new (not existing) Airbyte customer.",
    "lasts": "Credits applied to Airbyte Cloud usage.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/airbyte-startup-program-yc?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -440,7 +425,7 @@
    "conditions": null,
    "lasts": "Credits program; free plan 75k credits/month",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/confidence-by-spotify-confidence-early-stage-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -463,7 +448,7 @@
    "conditions": "Oracle reviews every application and selects at its discretion. It looks for a legally registered technology company with a proprietary product validated with customers or active pilots, a defined workload that can be built on or moved to Oracle Cloud Infrastructure, and room to scale. The program is offered only in the countries Oracle designates: it runs pages for the UK, Europe, Germany, Austria, France, Spain, Italy, the Netherlands, Poland, Sweden, Turkey, Ukraine, Israel, Brazil and Latin America, and none for the United States. Public entities and applicants with regulatory, sanctions or reputational risk are excluded, Oracle may check ownership before it decides, and existing OCI customers qualify only with a growth case Oracle accepts. The credits fall under Oracle's Cloud Services Agreement.",
    "lasts": "Credits last 12 months from the day Oracle makes them available; unused credits expire with no cash value.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -508,7 +493,7 @@
    "conditions": "Open to startups from any industry, with a focus on those building cloud-native applications. GPU instances are excluded from the credit allocation.",
    "lasts": "Credit amount depends on the tier granted.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/civo-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -523,7 +508,7 @@
    "conditions": "No educational institutions, consultancies, dev shops, or crypto-mining operations.",
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -538,7 +523,7 @@
    "conditions": "Access is via fal's partner programs (e.g., a16z portfolio, Entrepreneur First); a separate fal ventures Generative Media Fund invests up to $250K per team in cash plus fal credits.",
    "lasts": "Partner-deal credits; terms per program.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/fal-startup-deals-a16z-entrepreneur-first-partners?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -553,7 +538,7 @@
    "conditions": "Headline offer requires Y Combinator membership; Fivetran may backcharge companies not meeting eligibility.",
    "lasts": "Free usage valid over 12 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/fivetran-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -583,7 +568,7 @@
    "conditions": "Privately held, pre-Series B and under 10 years old; if you have raised, the latest round closed within the last 12 months. A business email (not a personal Gmail address) and a card on file, kept while credit remains; on Founders, the first $250 lands without a card. Portfolio and Agents need proof of backing (your investor or accelerator named). No prior Nirvana credits of equal value.",
    "lasts": "Founders: 12 months to spend. Portfolio and Agents: 24 months, released monthly against usage.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/nirvana-labs-startup-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -613,7 +598,7 @@
    "conditions": "Raised under $10M, functional MVP in production (or launch within 1-2 months), not on a paid enterprise plan, active dev team with a defined ASR use case. Cohort capped at 20 startups; bonus consideration for regulated industries, underrepresented languages, accessibility.",
    "lasts": "Cohort-based",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/speechmatics-speechmatics-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -628,7 +613,7 @@
    "conditions": "Company founded less than 5 years ago and has raised less than $50M in funding.",
    "lasts": "12 months of Enterprise-tier access.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/statsig-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -643,7 +628,7 @@
    "conditions": "Credit tier set by total funding raised.",
    "lasts": "Cohort-based selection.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/together-ai-startup-accelerator?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -658,7 +643,7 @@
    "conditions": "Series A or earlier, typically under 20 employees and less than 3 years old, with a live product or MVP and a verifiable company profile, building software rather than an agency or dev shop.",
    "lasts": "12 months to use the credits from activation.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/guepard-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -673,7 +658,7 @@
    "conditions": "Designed for seed-stage companies in a partner accelerator or with $1M to $5M raised from VCs; other startups are reviewed case by case, and bootstrapped startups are encouraged to apply. New Koyeb users must subscribe to a paid plan.",
    "lasts": "One-time credit grant on approval.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/koyeb-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -703,7 +688,7 @@
    "conditions": "Under 50 employees or actively building a new product with Resemble detection, watermarking, or identity verification built in; not an existing paid Resemble customer (free-tier users may apply); one application per company; clear use case and product roadmap. Recipients agree to 12 months of marketing collaboration.",
    "lasts": "Credits expire within 12 months of approval",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/resemble-ai-resemble-ai-builder-s-grant?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -827,7 +812,7 @@
    "conditions": "Y Combinator companies only, verified with a YC verification link. Portfolio companies of Resend's listed partners claim on that partner's page.",
    "lasts": "Credits for the current batch last 12 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/resend-for-yc-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -874,7 +859,7 @@
    "conditions": "Voice, video or physical AI must be core to the product; fewer than 50 employees; pre-Series A with under $5M raised (LiveKit reviews applications above that case by case); a live website with a publicly identifiable founding team; building for real end users; incorporated or incorporating; in production or launching within 6 months.",
    "lasts": "Credits expire 12 months after they are issued, or once they are used up, whichever comes first.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/livekit-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -904,7 +889,7 @@
    "conditions": "Must be new to CircleCI or on the Free plan; founded within the last 5 years; part of a recognized accelerator/VC OR proof of minimum $500K raised. Credit amount and duration vary by stage and location.",
    "lasts": "Promotional period up to 24 months or until credits consumed",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/circleci-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -919,7 +904,7 @@
    "conditions": "Raised less than $5M, founded less than 3 years ago, first-time E2B user. E2B's FAQ says teams that already use E2B or are on Pro can still apply, but teams on Pro get only the credits; the application form asks you to confirm you have no existing Pro or Enterprise tier. Open-source not required. Rejected-but-eligible applicants may reapply after 3 months.",
    "lasts": "One-time credits; the credits and the free Pro tier both end 12 months after the date you are accepted.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/e2b-e2b-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -934,7 +919,7 @@
    "conditions": null,
    "lasts": "One-time",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/linkup-linkup-startup-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -949,7 +934,7 @@
    "conditions": "Must be building a single product for many customers (dev shops, consultants, and marketing agencies are excluded); requires a live, functioning website and a valid company LinkedIn profile. New and existing Neo4j Aura users are both eligible.",
    "lasts": "Ongoing program; applications reviewed within ~5 business days.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/neo4j-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -964,7 +949,7 @@
    "conditions": null,
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/telnyx-telnyx-startups-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -979,7 +964,7 @@
    "conditions": "Company must be less than 5 years old and have raised less than $7.5M in funding.",
    "lasts": "50% off applies for 12 months, extendable for another 6 months by referring other startups; ongoing program.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/lightdash-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1009,7 +994,7 @@
    "conditions": "7 years old or younger, Series B or earlier, building a single software product (agencies and dev shops are not eligible), with an active company website and LinkedIn profile, and not previously accepted for the maximum credit offer. New and existing Atlas users can apply.",
    "lasts": "Activate the promo code within 30 days of receiving it. Credits last six months for $500 and 12 months for credits above $500, from activation.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/mongodb-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1024,7 +1009,7 @@
    "conditions": "Incorporated company with under $10M in funding, building a product on Hindsight whose customers use the agents. Agencies, custom solution shops and internal-only deployments do not qualify, and applicants must not already be paying Hindsight Cloud customers.",
    "lasts": "Credits last 3 months from approval.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/vectorize-hindsight-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1054,7 +1039,7 @@
    "conditions": "A verified business email domain is required. One application per company, one tier at a time. Tier 2 needs proof such as a batch page, program profile or funding news. Unused Tier 1 wallet credits do not roll over; credits expire at the end of each window; TinyFish may update or end the program at any time.",
    "lasts": "Tier 1 runs 6 months, Tier 2 credits run a year and the 50% discount lasts 24 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/tinyfish-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1084,7 +1069,7 @@
    "conditions": "Less than 7 years old, less than $15M in total funding raised, and a new Algolia customer.",
    "lasts": "Credits usable within first 12 months",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/algolia-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1099,7 +1084,7 @@
    "conditions": "Teams that have raised under $5m from institutional investors, have fewer than 20 people including founders, are backed by Y Combinator, Techstars or Antler, and are new to Bruin. Existing Bruin customers are not eligible. Credits expire 2 years after they are granted.",
    "lasts": "Credits are active for 2 years from the grant, then any unused balance expires.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/bruin-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1114,8 +1099,23 @@
    "conditions": "Current or past Y Combinator company, pre-Series D, and new to ClickHouse Cloud. A separate broader Cloud Startup Program exists with criteria on the program site.",
    "lasts": "Credits valid for ~24 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/clickhouse-cloud-startup-program-y-combinator?utm_source=github&utm_medium=startup-credits-list"
+  },
+  {
+   "company": "Daytona",
+   "program": "Daytona Startup Program",
+   "offer": "Start with $10K in compute credits and unlock more as you grow",
+   "offer_self_funded": null,
+   "who": "Startups building with Daytona sandboxes",
+   "needs_backing": false,
+   "category": "AI & ML",
+   "countries": [],
+   "conditions": null,
+   "lasts": "Ongoing",
+   "ends_on": null,
+   "checked": "2026-12-30",
+   "url": "https://startupperks.co/programs/daytona-daytona-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
    "company": "exe.dev",
@@ -1131,7 +1131,7 @@
    "conditions": "VC-backed, US-based, pre-Series-B startups less than 5 years old that have not received exe.dev credits before.",
    "lasts": "Credits valid for 12 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/exe-dev-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1146,7 +1146,7 @@
    "conditions": "For small teams building something new with Giggy's speech APIs; early ideas and working prototypes are welcome. Applications are reviewed individually, except that an application with an active community referral code is approved automatically. Only one-time Scale purchases made after approval are matched. Attribution (\"Powered by Giggy.ai\" or a visible credit) is required for audio generated during the grant period.",
    "lasts": "Matching continues on each qualifying purchase until the $10,000 lifetime cap is used. Matching credits expire with the purchase they match, one calendar year after it.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/giggy-giggy-grants?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1206,7 +1206,7 @@
    "conditions": "Applicants must be qualified academics; the credits support research and teaching goals in quantum information science.",
    "lasts": "One-time (per funded project)",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/ionq-ionq-research-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1236,7 +1236,7 @@
    "conditions": "Both tiers are for first-time customers. Build tier requires less than $10M in funding and at least $25K raised in seed funding, and additional criteria may apply. Scale tier requires backing from a LangChain premier VC partner and being Series A (up to $50M in funding) or earlier.",
    "lasts": "Startup Plan lasts 1 year before graduating to the Plus Plan (2 years for YC).",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/langsmith-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1266,7 +1266,7 @@
    "conditions": "The general program is for VC-backed startups with $1M to $10M in total funding; the $10,000 tier is for YC companies and portfolio companies of Nango's partner VCs, with proof of affiliation. Startups under $1M raised are pointed to Nango's free plan instead.",
    "lasts": "Six months of credits and the free Growth add-on.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/nango-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1281,7 +1281,7 @@
    "conditions": "Novita lists three baseline criteria: venture-backed and Series B or earlier, an AI-native product or platform, and a new Novita user. The application form asks for total funding raised, your sandbox use case, your current sandbox provider, and current and expected sandbox spend.",
    "lasts": "Credits are valid for up to six months, depending on the approved credit package.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/novita-ai-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1326,7 +1326,7 @@
    "conditions": "Bootstrapped and funded startups building with Sail can apply. Sail reviews every application individually, and applying does not guarantee approval or the maximum amount.",
    "lasts": "Sail's page does not say when the credits expire.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/sail-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1341,7 +1341,7 @@
    "conditions": "Prioritizes teams from leading accelerators, early-stage venture-backed companies, and exceptional bootstrapped founders; 20 or fewer employees; open to teams worldwide.",
    "lasts": "Up to 6 months",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/smallest-ai-smallest-ai-startup-grants?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1371,7 +1371,7 @@
    "conditions": "A partner code is required: turbopuffer gives credits 'to a select number of startups via our partners', and its FAQ says 'We offer codes via a group of investors, friends, and other partners.' The startup tier also requires fewer than 50 employees and under $50M raised.",
    "lasts": "Not stated",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/turbopuffer-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1388,7 +1388,7 @@
    "conditions": "MENA-based founding team (headquartered or primarily operating in the region), pre-seed to Series A, founded within the last 5 years, and under $10M raised. Hakim says its review team can override the gates for the right team.",
    "lasts": "Not stated on the page.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/hakim-ai-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1433,7 +1433,7 @@
    "conditions": "You need a live website you own, connected to AgentGrown with Google Search Console before you apply. New customers only: an account that has bought more than $100 of credit is not eligible, a payment card has to be saved before approval (it is not charged), and each company applies once. Joining lets AgentGrown show your company's name and logo as a customer.",
    "lasts": "The free plan ends 6 months after it starts, and it starts only if your agent calls AgentGrown within 30 days of approval.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/agentgrown-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1448,7 +1448,7 @@
    "conditions": null,
    "lasts": "While eligible",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/alchemy-alchemy-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1463,7 +1463,7 @@
    "conditions": "Pre-Series B, founded within ten years, with an AWS Paid Tier account. New to Activate credits or requesting more than previously received.",
    "lasts": "Activate credits are valid up to 2 years from the date of issue; one-time enrollment.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1493,7 +1493,7 @@
    "conditions": "Early-stage (pre-seed through Series B) building AI for critical industries; clear product thesis, working prototype or MVP, and a path to commercialization. Corti's pricing page describes the program more narrowly, for founders building in healthcare AI.",
    "lasts": "12 months",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/corti-corti-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1523,7 +1523,7 @@
    "conditions": "Under $5M raised in total, founded within the last 5 years, new to Edge (not a current customer) and backed by an approved accelerator, incubator or VC. The credits are for your first year on Edge.",
    "lasts": "Credits cover your first year on Edge.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/edge-network-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1545,7 +1545,7 @@
    "conditions": "Less than 2 years old, under $10M funding, under $2M ARR, fewer than 100 employees, Isaacus account under 3 months old, not previously a startup-credit recipient, not majority-owned by another company. Excluded: adult, gambling, arms, controlled substances, alcohol, tobacco.",
    "lasts": "$5,000 credits over 4 months; 50% discount for 12 months",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/isaacus-isaacus-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1560,7 +1560,7 @@
    "conditions": "Keenable lists who can apply: startups backed by Accel or Conviction, AI teams building something ambitious with less than $50M in funding, and friends and partners of Keenable. The form asks for a company email, your company website, your latest funding round and what you are building.",
    "lasts": "One-time credits, valid for 6 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/keenable-ai-startups-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1590,7 +1590,7 @@
    "conditions": "Startups founded within the last 5 years that have raised under $3M and are building an AI product or AI-powered workflows, applying with a company email and new to paid Lamatic plans. Bootstrapped teams are welcome.",
    "lasts": "Credits last 12 months from redemption.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/lamatic-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1620,22 +1620,22 @@
    "conditions": "Must be part of Y Combinator's accelerator program (W24 onwards) and be using or planning to integrate text-to-speech.",
    "lasts": "Credits for use during the first year.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/rime-rime-for-startups-yc-deal?utm_source=github&utm_medium=startup-credits-list"
   },
   {
    "company": "SendPulse",
    "program": "SendPulse Startup Grant",
-   "offer": "$5,000 in SendPulse credits",
+   "offer": "$5,000 grant credited to SendPulse balance",
    "offer_self_funded": null,
    "who": "Any startup",
    "needs_backing": false,
    "category": "Marketing & Sales",
    "countries": [],
-   "conditions": "Existing SendPulse users can apply only if they have used free plans. Users with a history of paid subscriptions are not eligible.",
-   "lasts": null,
+   "conditions": "You must have launched an innovative product within the past three years and never had a paid SendPulse plan. SendPulse excludes e-commerce projects and online businesses.",
+   "lasts": "Unused credits expire after 12 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/sendpulse-sendpulse-startup-grant?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1665,7 +1665,7 @@
    "conditions": "Startups funded from seed to Series A that are building a product on SurrealDB, where SurrealDB does real work in the architecture. SurrealDB asks for a case study (published only once you approve it) and feedback. Credits cannot be used to self-host.",
    "lasts": "Credits last 12 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/surrealdb-startup-programme?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1680,7 +1680,7 @@
    "conditions": "Must maintain a qualifying open-source project. Cohort-based applications. Not funding-gated.",
    "lasts": "12 months of credits per accepted cohort; reapply per cohort.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/vercel-open-source-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1725,7 +1725,7 @@
    "conditions": "Must be affiliated with an approved funding partner, have raised no more than a Series B round, be incorporated within the last 5 years, and be new to ClickUp or on the Free Forever plan.",
    "lasts": "Ongoing program",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/clickup-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1785,7 +1785,7 @@
    "conditions": null,
    "lasts": "New Subscriber Program is limited, while supplies last, with no end date stated. Terms and expiration apply to the credit.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/quartzy-quartzy-new-subscriber-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1800,7 +1800,7 @@
    "conditions": "The page does not list eligibility criteria. Tencent RTC decides from the questionnaire answers about use case, scale and status.",
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/tencent-rtc-startups-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1815,7 +1815,7 @@
    "conditions": "For startups from pre-seed through Series A that are building with AI and are new to Exa's paid plans; Exa decides eligibility, one per company. The form asks how you are backed (bootstrapped is an option), your Exa account, a work email, your company name and website, what you are building and an optional partner code. The credits cannot be combined with other offers, including the standard credit on Exa's pricing page.",
    "lasts": "Starting credits expire 6 months after they are issued; matched credits must be unlocked within 12 months of enrollment and expire 12 months after enrollment.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/exa-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1830,7 +1830,7 @@
    "conditions": "The $500 setup fee is paid, not a free perk. The $2,500 in credits expire 365 days after the incorporation date.",
    "lasts": "Credits valid for one year from incorporation; registered agent $100 a year after year one.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/stripe-atlas-incorporation-credits-perks?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1860,7 +1860,7 @@
    "conditions": "For startups building voice AI products or features, incorporated in the last 2 years, with less than $5M in total funding, launching to customers soon.",
    "lasts": "Not stated.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/layercode-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1875,7 +1875,7 @@
    "conditions": "At least $250K and less than $50M raised in total; first-time LlamaIndex customers only; documents in your core product.",
    "lasts": "Credits available for one year",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/llamaindex-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1954,7 +1954,7 @@
    "conditions": "Applications open December 21, 2026. New AIRA customers only: a workspace that has already paid for Pro, Firms or a paid pilot, or came in through a sales link, is not eligible. Activation costs a one-time $29 fee within 14 days of acceptance. The credit does not cover AIRA Plus, the paid pilot, setup fees, top-ups or taxes, cannot be combined with another AIRA trial, pilot or promotion, and expires at the end of its 12 or 15 month window. One credit per applicant in any 12 months.",
    "lasts": "The credit expires 12 or 15 months after the activation fee is paid; AIRA may end the program for future applicants at any time.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/aira-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -1987,7 +1987,7 @@
    "conditions": "Open to teams based in Europe and Asia with real users, meaningful traction, revenue or institutional backing. One application per company every 3 months; credits cannot be resold or transferred, and approval usually includes a short intro call.",
    "lasts": "fal states no expiry for these credits.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2052,7 +2052,7 @@
    "conditions": "Liner says the grant is aimed at early-stage startups and that the current eligibility terms are on the application form. It asks for a company domain email, since the program is for startups rather than personal projects.",
    "lasts": "One-time grant of API credits. The page does not state an expiry date.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/liner-startup-grant-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2097,7 +2097,7 @@
    "conditions": "Tiers are based on funding raised, which Runpod may verify, and a person approves every application. A startup that raised between $1M and $5M needs a verified VC to get free credits. Existing Runpod customers can apply only for the Growth Track. One offer per company. Runpod reviews your company email, website, LinkedIn, workload, funding and revenue as you describe them on the form.",
    "lasts": "Credits expire 1 year after they are issued.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2157,7 +2157,7 @@
    "conditions": "A company incorporated within the last seven years, with a product to build on Solar and a developer to build it. Upstage reviews for a clear Solar use case and a plan to ship within 90 days; acceptance depends on available capacity in the pilot.",
    "lasts": "Credits last 90 days from acceptance; the account then moves to standard billing.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/upstage-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2247,7 +2247,7 @@
    "conditions": "Offer valid only for startups; must not be an existing Mux customer and must be a first-time recipient of Mux credits.",
    "lasts": "Credits must be used within 1 year of activation.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/mux-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2262,7 +2262,7 @@
    "conditions": "You need a paid ChatGPT Pro subscription or a ChatGPT Business workspace with paid seats that has been active for at least 7 days. Plus, free trials, Enterprise and Edu do not qualify. The person claiming must own the subscription or workspace and the API organization that receives the credits, with the same email address on both accounts.",
    "lasts": "Monthly while the subscription stays eligible, or once a year for Business workspaces billed annually upfront. Each grant expires at the end of its billing cycle, monthly or annual, and unused credits do not roll over.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/openai-api-credits-chatgpt-subscribers?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2412,7 +2412,7 @@
    "conditions": null,
    "lasts": "One-time",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/mixedbread-mixedbread-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2461,21 +2461,6 @@
    "url": "https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
-   "company": "Daytona",
-   "program": "Daytona free compute",
-   "offer": "$200 in free compute",
-   "offer_self_funded": null,
-   "who": "Any new customer",
-   "needs_backing": false,
-   "category": "AI & ML",
-   "countries": [],
-   "conditions": "The second $100 needs a card on file. The credits go to personal organizations, and the pricing page states no expiry.",
-   "lasts": "Free compute included; no expiry stated on the pricing page.",
-   "ends_on": null,
-   "checked": "2026-12-29",
-   "url": "https://startupperks.co/programs/daytona-free-plan?utm_source=github&utm_medium=startup-credits-list"
-  },
-  {
    "company": "Deepgram",
    "program": "Deepgram Free credit",
    "offer": "$200 in free credit",
@@ -2502,8 +2487,25 @@
    "conditions": "New IBM Cloud accounts only (the email address must not belong to an existing account). A credit card is required up front for verification. The credit is for first-time Pay-as-you-go accounts, cannot be used with third-party offerings and might not be available for all accounts.",
    "lasts": "One-time: the credit is available for 30 days. The always-free Lite plans have no end date.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/ibm-cloud-new-account-credit?utm_source=github&utm_medium=startup-credits-list"
+  },
+  {
+   "company": "Indeed",
+   "program": "Indeed Sponsored Job credit",
+   "offer": "$200 job posting credit for new US advertisers",
+   "offer_self_funded": null,
+   "who": "Any new customer",
+   "needs_backing": false,
+   "category": "Security, Legal & HR",
+   "countries": [
+    "United States"
+   ],
+   "conditions": "For new advertisers in the US who have not received any earlier credit on Indeed. Once the credit has expired, Indeed charges you according to the sponsored job's budget.",
+   "lasts": "The credit expires one year after you redeem it.",
+   "ends_on": null,
+   "checked": "2026-12-30",
+   "url": "https://startupperks.co/programs/indeed-sponsored-job-credit?utm_source=github&utm_medium=startup-credits-list"
   },
   {
    "company": "Microsoft",
@@ -2532,7 +2534,7 @@
    "conditions": null,
    "lasts": "One-time $200 trial credit",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/vexxhost-vexxhost-openstack-passport-200-credit?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2562,7 +2564,7 @@
    "conditions": null,
    "lasts": "One-time",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/reducto-reducto-free-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2607,7 +2609,7 @@
    "conditions": null,
    "lasts": "One-time (credits expire 6 months after signup)",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/databento-databento-free-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2622,8 +2624,23 @@
    "conditions": "New customers who have not yet signed up for a free trial. A valid payment method is required. GPU plans are excluded, and one promo code can be redeemed per business.",
    "lasts": "One-time for a new account. Unused credit expires at the end of the trial period; the pricing FAQ's example is 60 days and the sign-up page states no length.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/akamai-linode-new-user-credit?utm_source=github&utm_medium=startup-credits-list"
+  },
+  {
+   "company": "Daytona",
+   "program": "Daytona free compute",
+   "offer": "$100 in free compute for verifying email + $100 for adding a card",
+   "offer_self_funded": null,
+   "who": "Any new customer",
+   "needs_backing": false,
+   "category": "AI & ML",
+   "countries": [],
+   "conditions": "The second $100 needs a card on file. The credits go to personal organizations, and the pricing page states no expiry.",
+   "lasts": "Free compute included; no expiry stated on the pricing page.",
+   "ends_on": null,
+   "checked": "2026-12-30",
+   "url": "https://startupperks.co/programs/daytona-free-plan?utm_source=github&utm_medium=startup-credits-list"
   },
   {
    "company": "E2B",
@@ -2637,7 +2654,7 @@
    "conditions": "Sessions on the Hobby tier run up to 1 hour, and usage beyond the credit is billed separately.",
    "lasts": "One-time $100 usage credit.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/e2b-free-plan?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2652,7 +2669,7 @@
    "conditions": "For startups and indie projects. No credit card is needed to apply, but after approval EmberCloud asks you to add $5 to verify your company.",
    "lasts": "EmberCloud's page does not say when the credits expire.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/embercloud-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2682,23 +2699,8 @@
    "conditions": null,
    "lasts": "One-time",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/goldsky-goldsky-free-credits?utm_source=github&utm_medium=startup-credits-list"
-  },
-  {
-   "company": "Indeed",
-   "program": "Indeed Sponsored Job credit",
-   "offer": "$100 credit on your first sponsored job",
-   "offer_self_funded": null,
-   "who": "Any new customer",
-   "needs_backing": false,
-   "category": "Security, Legal & HR",
-   "countries": [],
-   "conditions": "Only for employers who have never advertised on Indeed, sponsoring the job through an applicant tracking system. Once the credit has expired, Indeed charges your card for the sponsored job's budget.",
-   "lasts": "The credit expires one year after you redeem it.",
-   "ends_on": null,
-   "checked": "2026-12-29",
-   "url": "https://startupperks.co/programs/indeed-sponsored-job-credit?utm_source=github&utm_medium=startup-credits-list"
   },
   {
    "company": "Kamatera",
@@ -2757,7 +2759,7 @@
    "conditions": "You must have launched your product, be charging for it, and have taken no outside investment.",
    "lasts": "One-time account credit; Postmark states no expiry.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/postmark-bootstrapper-credit?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2787,7 +2789,7 @@
    "conditions": null,
    "lasts": "One-time credits that last 7 days.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/lindy-free-trial-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2808,7 +2810,7 @@
   {
    "company": "Voicegain",
    "program": "Voicegain Free Credits",
-   "offer": "$50 in free credits (business email)",
+   "offer": "$50 in platform credit",
    "offer_self_funded": null,
    "who": "Any new customer",
    "needs_backing": false,
@@ -2817,7 +2819,7 @@
    "conditions": "A business email is needed for the $50 credit; a personal email gets $5. No credit card required.",
    "lasts": "While eligible",
    "ends_on": null,
-   "checked": "2026-12-27",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/voicegain-voicegain-free-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2832,7 +2834,7 @@
    "conditions": "A company email account and website, pre-seed funding and an app in beta; Agora also encourages other startups to apply.",
    "lasts": "While in program",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/agora-agora-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2849,7 +2851,7 @@
    "conditions": "For venture-backed startups from pre-seed through Series A that have raised $500K or more, with a US-registered business entity and an active Airwallex account. Existing Airwallex customers are not eligible. New customers only; eligibility requirements and terms apply.",
    "lasts": "Cashback is 10% for the first 90 days, then 2%; the T:0 discount lasts the first year.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/airwallex-for-startups-us?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2881,7 +2883,7 @@
    "conditions": "Early-stage teams building voice/Speech AI products.",
    "lasts": "$1,500 in credits each month for 12 months. Startup discounts continue after the credits run out, then standard pricing phases in.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/assemblyai-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2913,7 +2915,7 @@
    "conditions": null,
    "lasts": "12 months of free access; 2x rollover on unused credits",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/cartesia-startups-grant?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2928,7 +2930,7 @@
    "conditions": "Selective, cohort-based intake; personalized evaluation via a call rather than automated screening.",
    "lasts": "Credits cover the first year. Startups are picked in selection rounds, the next one on January 7, 2027; applications are open between rounds too.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/clever-cloud-up-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2966,7 +2968,7 @@
    "conditions": null,
    "lasts": "Trial credits valid 6 months from activation",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/cloudferro-cloudferro-creodias-free-trial?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -2998,7 +3000,7 @@
    "conditions": null,
    "lasts": "3 to 6 month grant terms; +30% discount for 1 year after grant completion.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/cloudmts-cloudmts-startup-grant?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3028,7 +3030,7 @@
    "conditions": "You must join Clowdey's AWS Organization: Clowdey sees only your billing, never your data, code or configuration, and once the credits run out your ongoing AWS bill runs through Clowdey as billing partner. You can leave the organization in one click and billing returns to AWS. No minimum AWS spend and no long-term contract. Clowdey asks for your average monthly AWS spend, company details (pitch deck and LinkedIn) and payment details. Clowdey told StartupPerks the service is for companies under 10 years old.",
    "lasts": "Credits are used against your AWS bill until they run out or expire under AWS's terms; afterwards Clowdey offers discounts on the ongoing bill.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/clowdey-aws-credits?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3043,7 +3045,7 @@
    "conditions": "Founded within last 5 years (Series B or earlier, with exceptions), new to Confluent (not a Commit customer), not previously received Confluent credits.",
    "lasts": "Includes one year of technical support.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/confluent-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3060,7 +3062,7 @@
    "conditions": "Incorporated fewer than 5 years ago, operational website, documented growth strategy, and commitment to European data sovereignty/GDPR.",
    "lasts": "Credits valid for 18 months; Cyso may extend the program based on your progress and needs.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/cyso-cloud-cyso-cloud-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3075,7 +3077,7 @@
    "conditions": "Must have raised between $250K and $10M and been founded in the last 2 years, with a working website and a business email address.",
    "lasts": "One-time grant; the credits expire 1 year after approval.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/deepinfra-deepinfra-deepstart?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3090,7 +3092,7 @@
    "conditions": "Non-dilutive, no equity. AI-native startups needing fast inference (pre-seed through Series B).",
    "lasts": "One-time build credit.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/fireworks-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3120,7 +3122,7 @@
    "conditions": "Designed for early-stage AI startups; benefit scales with spend rather than a fixed credit cap.",
    "lasts": "Grant credits do not expire (no promotional-credit expiry cycle).",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/gcore-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3180,7 +3182,7 @@
    "conditions": "Company established less than 5 years ago; not publicly listed; no more than 50% of shares held by a listed company.",
    "lasts": "Rolling applications",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/huawei-cloud-huawei-cloud-startup-program-spark?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3304,7 +3306,7 @@
    "conditions": "Backed by a VC firm in OpenAI's partner network (OpenAI names Thrive Capital, Sequoia, a16z, Kleiner Perkins and Conviction Partners as examples; ask your VC whether it is a partner). The credit application asks for a unique referral code from your VC, a description of your product and how you plan to use the API, your company name and key team contacts with a valid business email, basic funding details and your OpenAI organization ID. No pitch deck is needed.",
    "lasts": "Credit grants carry an expiry date that OpenAI cannot extend; when credits run out, the account moves to standard billing.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/openai-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3381,7 +3383,7 @@
    "conditions": "Must be backed by one of Plivo's partner funds/accelerators. Named partner funds include Y Combinator, Techstars, Antler, South Park Commons, Nexus Ventures, Lightspeed, Elevation Capital, Blume Ventures, Kae Capital, Together Fund, Initialized Capital, Boldstart Ventures, Focal, and Upekkha.",
    "lasts": "Ongoing program",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/plivo-plivo-startup-credits-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3465,7 +3467,7 @@
    "conditions": "Less than 5 years old, less than 50 employees and not yet a Scaleway client. Applicants must verify their identity. Tier depends on stage: Early Stage runs from pre-seed to seed, Growth from seed to Series A.",
    "lasts": "Rolling applications; credits valid over the tier window (6-12 months).",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/scaleway-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3482,7 +3484,7 @@
    "conditions": "Targets startups and incubators.",
    "lasts": "Ongoing program",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/scalingo-scalingo-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3512,7 +3514,7 @@
    "conditions": null,
    "lasts": "While eligible",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/signzy-signzy-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3527,7 +3529,7 @@
    "conditions": "Early-stage company building on Snowflake; credit tier depends on stage and partner validation.",
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/snowflake-startup-program-startup-accelerator?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3577,7 +3579,7 @@
    "conditions": "Early-stage, venture-backed companies: the application must include proof of institutional funding (a PitchBook or similar link naming your investors, articles announcing the funding, or other documentation). Fee credits go to approved startups with an active Stripe account on Stripe's standard pricing, with access to a Stripe Dashboard and not connected to a platform that controls their pricing. A startup can redeem one offer in its lifetime. Existing Stripe users can apply.",
    "lasts": "You have 12 months to activate the offer; once activated it lasts 12 months or until you reach the offer limit, whichever comes first, and it does not apply to payments made before activation.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/stripe-startups-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3592,7 +3594,7 @@
    "conditions": "For early-stage, VC backed startups. The form asks for a work email and your latest funding round.",
    "lasts": "The program credits run for 6 months.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/tavily-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3607,7 +3609,7 @@
    "conditions": "Strong fit: a working product or MVP, a credible path to production, an engaged technical founder, TigerGraph becoming part of the product delivered to customers, and a repeatable commercial product. TigerGraph gives priority to venture-backed or revenue-generating companies through Series B.",
    "lasts": "90 days to build, then up to 12 months in production, then startup pricing.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/tigergraph-for-startups?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3624,7 +3626,7 @@
    "conditions": null,
    "lasts": "From 1 to 6 months, usually at least 3; unused grant is lost when the term ends. The offer has no fixed end date but may end at any time if resources run out.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/timeweb-cloud-timeweb-cloud-grant?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3639,7 +3641,7 @@
    "conditions": "Aimed at venture-backed founders building on Turso's many-database architecture. Rolling review.",
    "lasts": "Rolling applications.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/turso-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3669,7 +3671,7 @@
    "conditions": "Incorporated within 5 years, revenue under $1M, team under 20, not a Veridion competitor, building a data-powered product (fintech, SaaS, insurtech, procuretech or adjacent).",
    "lasts": "Credits cover up to 3 months, then tier-based pricing",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/veridion-veridion-startup-program?utm_source=github&utm_medium=startup-credits-list"
   },
   {
@@ -3706,7 +3708,7 @@
    "conditions": null,
    "lasts": "One-time grant, approved in ~1 week; includes 1 year priority support, then a 20% ongoing discount.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "url": "https://startupperks.co/programs/yandex-cloud-yandex-cloud-boost?utm_source=github&utm_medium=startup-credits-list"
   },
   {

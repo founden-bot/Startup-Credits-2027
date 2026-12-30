@@ -5,14 +5,14 @@ description: "Vercel for startups in 2027: Up to $30,000 in credits. Who can get
 
 # Vercel startup credits, 2027
 
-**Checked Dec 29, 2026.**
+**Checked Dec 30, 2026.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
 | Vercel | [Vercel for Startups](https://startupperks.co/programs/vercel-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $30,000 in credits | Startups backed by an investor or accelerator | Dec 29, 2026 |
-| Vercel | [Vercel Open Source Program](https://startupperks.co/programs/vercel-open-source-program?utm_source=github&utm_medium=startup-credits-list) | $3,600 Vercel platform credits over 3 years + OSS Starter Pack with credits from third-party services | Any new customer | Dec 29, 2026 |
+| Vercel | [Vercel Open Source Program](https://startupperks.co/programs/vercel-open-source-program?utm_source=github&utm_medium=startup-credits-list) | $3,600 Vercel platform credits over 3 years + OSS Starter Pack with credits from third-party services | Any new customer | Dec 30, 2026 |
 
 ## What does Vercel for Startups give you?
 

@@ -24,7 +24,6 @@ https://founden-bot.github.io/Startup-Credits-2027/companies/aiven.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/backblaze.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/byteplus.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/datadog.html
-https://founden-bot.github.io/Startup-Credits-2027/companies/daytona.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/deepgram.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/fly-io.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/fpt-cloud.html
@@ -68,6 +67,7 @@ https://founden-bot.github.io/Startup-Credits-2027/companies/svix.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/tinyfish.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/algolia.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/bruin.html
+https://founden-bot.github.io/Startup-Credits-2027/companies/daytona.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/exe-dev.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/github.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/langchain.html
@@ -100,6 +100,7 @@ https://founden-bot.github.io/Startup-Credits-2027/companies/airwallex.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/brex.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/cartesia.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/cloudvisor.html
+https://founden-bot.github.io/Startup-Credits-2027/companies/clowdey.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/confluent.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/deepinfra.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/kiro.html
