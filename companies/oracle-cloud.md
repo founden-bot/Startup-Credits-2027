@@ -5,26 +5,26 @@ description: "Oracle Cloud for startups in 2027: USD 5,000 to USD 60,000 in Univ
 
 # Oracle Cloud startup credits, 2027
 
-**Checked Dec 30, 2026.**
+**Checked Dec 31, 2026.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| Oracle Cloud | [Oracle Startup Growth Engine](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) | USD 5,000 to USD 60,000 in Universal Credits | Any registered company | Dec 30, 2026 |
+| Oracle Cloud | [Oracle Startup Growth Engine](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) | USD 5,000 to USD 60,000 in Universal Credits | Any registered company | Dec 31, 2026 |
 | Oracle Cloud | [Oracle Cloud Free Trial Credit](https://startupperks.co/programs/oracle-cloud-free-trial-credit?utm_source=github&utm_medium=startup-credits-list) | $300 in credit for 30 days | Any new customer | Dec 29, 2026 |
 
 ## How much OCI credit does Oracle Startup Growth Engine provide?
 
-Selected startups receive between USD 5,000 and USD 60,000 in Universal Credits exclusively for Oracle Cloud Infrastructure (OCI). [Oracle Cloud: how to get it](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Selected startups receive between USD 5,000 and USD 60,000 in Universal Credits exclusively for Oracle Cloud Infrastructure (OCI). [Oracle Cloud: how to get it](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Who qualifies for Oracle Startup Growth Engine?
 
-Legally registered technology companies in designated countries developing digital products or platforms with scalable OCI workloads. [Oracle Cloud: how to get it](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Legally registered technology companies in designated countries developing digital products or platforms with scalable OCI workloads. [Oracle Cloud: how to get it](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Can existing Oracle Cloud customers apply to Oracle Startup Growth Engine?
 
-Yes, if there is a substantial business case for growth discussed and accepted by Oracle, with no outstanding debts or default history. [Oracle Cloud: how to get it](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Yes, if there is a substantial business case for growth discussed and accepted by Oracle, with no outstanding debts or default history. [Oracle Cloud: how to get it](https://startupperks.co/programs/oracle-startup-growth-engine?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How much credit does Oracle Cloud give new accounts?
 

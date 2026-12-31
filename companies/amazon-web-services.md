@@ -5,41 +5,41 @@ description: "AWS (Amazon Web Services) for startups in 2027: Up to $200,000 USD
 
 # AWS (Amazon Web Services) startup credits, 2027
 
-**Checked Dec 30, 2026.**
+**Checked Dec 31, 2026.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| Amazon Web Services | [AWS Activate Portfolio](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) | Up to $200,000 USD in Activate Credits | Pre-Series B teams with an Activate Provider Org ID | Dec 30, 2026 |
-| Amazon Web Services | [AWS Activate Founders](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 USD in Activate Credits<br>Without investors: $1,000 in starting AWS credits | Self-funded startups without an Activate provider | Dec 30, 2026 |
+| Amazon Web Services | [AWS Activate Portfolio](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) | Up to $200,000 USD in Activate Credits | Pre-Series B teams with an Activate Provider Org ID | Dec 31, 2026 |
+| Amazon Web Services | [AWS Activate Founders](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 USD in Activate Credits<br>Without investors: $1,000 in starting AWS credits | Self-funded startups without an Activate provider | Dec 31, 2026 |
 | Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Dec 29, 2026 |
 | Amazon Web Services | [Amazon SES free tier credits](https://startupperks.co/programs/amazon-ses-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in AWS Free Tier credits | Any new customer | Dec 29, 2026 |
 | Amazon Web Services | [AWS Free Tier Credits](https://startupperks.co/programs/amazon-web-services-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in credits for 6 months | Any new customer | Dec 29, 2026 |
 
 ## How much are AWS Activate Portfolio credits?
 
-Up to $200,000 in Activate Credits for startups backed by an Activate Provider. What you get depends on your provider's offer: AWS's own example is a provider with $25K for pre-seed startups and $100K for seed-stage startups. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Up to $200,000 in Activate Credits for startups backed by an Activate Provider. What you get depends on your provider's offer: AWS's own example is a provider with $25K for pre-seed startups and $100K for seed-stage startups. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## What is an AWS Activate Organization ID and is there a list of Activate Providers?
 
-An Organization ID (Org ID) is the unique identifier each Activate Provider (a VC firm, accelerator, incubator or other startup-enabling organization) holds, and you get it from that provider, not from AWS. AWS says it is confidential and "not a promotional code", and it names only examples of providers. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+An Organization ID (Org ID) is the unique identifier each Activate Provider (a VC firm, accelerator, incubator or other startup-enabling organization) holds, and you get it from that provider, not from AWS. AWS says it is confidential and "not a promotional code", and it names only examples of providers. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Who qualifies for AWS Activate Portfolio, and how do I apply?
 
-Startups affiliated with an Activate Provider that hold its Org ID, are pre-Series B and founded in the past 10 years, have a fully functioning website and have no earlier Activate Credits of equal or greater value. Apply from AWS's credits page with an AWS Builder ID and your provider's Org ID. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Startups affiliated with an Activate Provider that hold its Org ID, are pre-Series B and founded in the past 10 years, have a fully functioning website and have no earlier Activate Credits of equal or greater value. Apply from AWS's credits page with an AWS Builder ID and your provider's Org ID. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-portfolio-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How much are AWS Activate Founders credits?
 
-Activate Founders starts a self-funded startup with $1,000 in Activate Credits. AWS says "Select participants may qualify for additional credits up to $5,000", and these pages do not say how a startup becomes one. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Activate Founders starts a self-funded startup with $1,000 in Activate Credits. AWS says "Select participants may qualify for additional credits up to $5,000", and these pages do not say how a startup becomes one. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Who qualifies for AWS Activate Founders?
 
-Self-funded startups with no Activate Provider. AWS lists four conditions: new to Activate Credits, self-funded, a fully functioning company website, and founded in the past 10 years. The AWS account must be on a paid plan. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Self-funded startups with no Activate Provider. AWS lists four conditions: new to Activate Credits, self-funded, a fully functioning company website, and founded in the past 10 years. The AWS account must be on a paid plan. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How do I apply for AWS Activate Founders and where do I sign in?
 
-Use Apply now on AWS's credits page: create an AWS Builder ID, complete your Activate profile, choose Founders, link an AWS account to the Builder ID and submit. You sign in with that Builder ID on the AWS Startups site. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Use Apply now on AWS's credits page: create an AWS Builder ID, complete your Activate profile, choose Founders, link an AWS account to the Builder ID and submit. You sign in with that Builder ID on the AWS Startups site. [Amazon Web Services: how to get it](https://startupperks.co/programs/aws-activate-founders-package?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How much credit does the AWS Free Tier give new accounts?
 

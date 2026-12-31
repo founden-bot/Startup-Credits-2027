@@ -11,20 +11,20 @@ description: "Microsoft Azure for startups in 2027: Up to $150K USD in Startup c
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| Microsoft | [Microsoft for Startups](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) | Up to $150K USD in Startup credits<br>Without investors: Up to $5,000 after business verification | Private software startups with a product they own | Dec 30, 2026 |
+| Microsoft | [Microsoft for Startups](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) | Up to $150K USD in Startup credits<br>Without investors: Up to $5,000 after business verification | Private software startups with a product they own | Dec 31, 2026 |
 | Microsoft | [Azure Free Account Credit](https://startupperks.co/programs/microsoft-azure-free-account-credit?utm_source=github&utm_medium=startup-credits-list) | $200 credit to use on Azure services within 30 days | Any new customer | Dec 31, 2026 |
 
 ## How many Azure credits does Microsoft for Startups give?
 
-Up to $200 when you join, and up to $150,000 over time. Microsoft raises the limit by itself, with no new application, as your startup verifies its business, uses more Azure services and keeps a steady monthly spend. [Microsoft: how to get it](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Up to $200 when you join, and up to $150,000 over time. Microsoft raises the limit by itself, with no new application, as your startup verifies its business, uses more Azure services and keeps a steady monthly spend. [Microsoft: how to get it](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Is the $1,000 Azure for Startups credit still available?
 
-With an investor referral code, yes: Microsoft's application guide gives $1,000 in starter credits with a code from a partner in its Investor Network, and $200 without one. Without a code, its FAQ describes the same start for startups new to Azure: "$200 of initial startup credits for 90 days, then an additional $4,800 for 180 days after business verification". [Microsoft: how to get it](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+With an investor referral code, yes: Microsoft's application guide gives $1,000 in starter credits with a code from a partner in its Investor Network, and $200 without one. Without a code, its FAQ describes the same start for startups new to Azure: "$200 of initial startup credits for 90 days, then an additional $4,800 for 180 days after business verification". [Microsoft: how to get it](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Who qualifies for Microsoft for Startups?
 
-Privately held, for-profit companies that build their own software product, are headquartered where Azure is available, have not raised Series C or later and have had no more than $350,000 in free Azure credits. You do not need an investor to join. [Microsoft: how to get it](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Privately held, for-profit companies that build their own software product, are headquartered where Azure is available, have not raised Series C or later and have had no more than $350,000 in free Azure credits. You do not need an investor to join. [Microsoft: how to get it](https://startupperks.co/programs/microsoft-for-startups-founders-hub?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How much credit does the Azure free account give, and for how long?
 

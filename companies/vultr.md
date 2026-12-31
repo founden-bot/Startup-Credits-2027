@@ -5,26 +5,26 @@ description: "Vultr for startups in 2027: Up to $100K in cloud credits and 35% l
 
 # Vultr startup credits, 2027
 
-**Checked Dec 30, 2026.**
+**Checked Dec 31, 2026.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| Vultr | [Vultr Digital Startup Program](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $100K in cloud credits and 35% long-term discounts | Recently funded Series A to E startups with six months of cloud invoices | Dec 30, 2026 |
+| Vultr | [Vultr Digital Startup Program](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $100K in cloud credits and 35% long-term discounts | Recently funded Series A to E startups with six months of cloud invoices | Dec 31, 2026 |
 | Vultr | [Vultr New Customer Credit](https://startupperks.co/programs/vultr-new-customer-credit?utm_source=github&utm_medium=startup-credits-list) | Up to $300 free credit with a promo code | Any new customer | Dec 27, 2026 |
 
 ## How much credit does the Vultr Digital Startup Program offer?
 
-Eligible startups receive up to $100K in Vultr cloud credits plus 35% long-term discounts and migration support across 34 cloud data center regions worldwide. [Vultr: how to get it](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Eligible startups receive up to $100K in Vultr cloud credits plus 35% long-term discounts and migration support across 34 cloud data center regions worldwide. [Vultr: how to get it](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Which funding stages qualify for the Vultr Digital Startup Program?
 
-Applicants must have secured recent Series A, B, C, D, or E financing. Earlier pre-seed or bootstrapped startups do not meet the startup program funding bar. [Vultr: how to get it](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Applicants must have secured recent Series A, B, C, D, or E financing. Earlier pre-seed or bootstrapped startups do not meet the startup program funding bar. [Vultr: how to get it](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## What documentation does Vultr ask for when applying?
 
-Applicants must share their last 6 months of cloud compute invoices and agree to be publicly referenceable as a member of the Vultr Digital Start-up Program. [Vultr: how to get it](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Applicants must share their last 6 months of cloud compute invoices and agree to be publicly referenceable as a member of the Vultr Digital Start-up Program. [Vultr: how to get it](https://startupperks.co/programs/vultr-digital-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How much free credit does Vultr give new customers?
 

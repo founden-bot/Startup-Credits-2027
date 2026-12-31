@@ -5,26 +5,26 @@ description: "Runpod for startups in 2027: $1,000 in credits (Starter Tier). Who
 
 # Runpod startup credits, 2027
 
-**Checked Dec 30, 2026.**
+**Checked Dec 31, 2026.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| Runpod | [Runpod Startup Program](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) | $1,000 in credits (Starter Tier); $25,000 in bonus credits on a $50,000 upfront commitment (Growth Tier) | Any startup | Dec 30, 2026 |
+| Runpod | [Runpod Startup Program](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) | $1,000 in credits (Starter Tier); $25,000 in bonus credits on a $50,000 upfront commitment (Growth Tier) | Any startup | Dec 31, 2026 |
 | Runpod | [Runpod bonus credit for new accounts](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) | $5-$500 bonus credits for non-European customers; fixed $5 bonus for European customers | Any new customer | Dec 30, 2026 |
 
 ## What Runpod products can startup credits pay for?
 
-Every tier gets full access to the Runpod platform: credits can be spent across Pods, Serverless, Clusters, and Storage. [Runpod: how to get it](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Every tier gets full access to the Runpod platform: credits can be spent across Pods, Serverless, Clusters, and Storage. [Runpod: how to get it](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Who qualifies for the Runpod Startup Program?
 
-Startups with a real AI workload and near-term GPU needs. Starter is for those that raised under $1M, Venture for those under $5M with a verified VC, and Growth Track for those over $5M. [Runpod: how to get it](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Startups with a real AI workload and near-term GPU needs. Starter is for those that raised under $1M, Venture for those under $5M with a verified VC, and Growth Track for those over $5M. [Runpod: how to get it](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How are Runpod startup credits delivered and when do they expire?
 
-Starter credits come as a code by email, Venture credits are added once Runpod confirms your VC, and Growth Track bonus credits are added with your deposit. All expire 1 year after they are issued. [Runpod: how to get it](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Starter credits come as a code by email, Venture credits are added once Runpod confirms your VC, and Growth Track bonus credits are added with your deposit. All expire 1 year after they are issued. [Runpod: how to get it](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Is there a Runpod referral code or promo code?
 
