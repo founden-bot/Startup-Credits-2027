@@ -5,7 +5,7 @@ description: "29 credit offers for databases and data in 2027, from Databricks, 
 
 # Startup credits for databases and data, 2027
 
-**29 offers, 19 of them without an investor. Updated Dec 30, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**29 offers, 19 of them without an investor. Updated Dec 31, 2026. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 
@@ -25,17 +25,17 @@ description: "29 credit offers for databases and data in 2027, from Databricks, 
 | MongoDB | [MongoDB for Startups](https://startupperks.co/programs/mongodb-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $15,000 in MongoDB Atlas credits<br>Without investors: Baseline Atlas credits | Any startup | Dec 30, 2026 |
 | Bruin | [Bruin for Startups](https://startupperks.co/programs/bruin-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10,000 in Bruin Cloud credits, a dedicated Slack channel shared with Bruin engineers and staff, and up to 20% off once the credits run out | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | ClickHouse | [ClickHouse Cloud Startup Program (Y Combinator)](https://startupperks.co/programs/clickhouse-cloud-startup-program-y-combinator?utm_source=github&utm_medium=startup-credits-list) | $10,000 in ClickHouse Cloud credits, valid for 24 months | Startups in an accelerator | Dec 30, 2026 |
-| Prisma | [Prisma for Startups](https://startupperks.co/programs/prisma-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10k credits | Any startup | Dec 29, 2026 |
+| Prisma | [Prisma for Startups](https://startupperks.co/programs/prisma-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10k credits | Any startup | Dec 30, 2026 |
 | turbopuffer | [turbopuffer for Startups](https://startupperks.co/programs/turbopuffer-startups?utm_source=github&utm_medium=startup-credits-list) | $8,192 in credits | Startups referred by a partner of the program | Dec 30, 2026 |
 | SurrealDB | [SurrealDB Startup Programme](https://startupperks.co/programs/surrealdb-startup-programme?utm_source=github&utm_medium=startup-credits-list) | $5,000 in credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | Estuary | [Estuary for Startups](https://startupperks.co/programs/estuary-for-startups?utm_source=github&utm_medium=startup-credits-list) | $2,000 of free Estuary credits | Any startup | Dec 29, 2026 |
 | Cockroach Labs | [CockroachDB Cloud free trial credits](https://startupperks.co/programs/cockroachdb-for-startups?utm_source=github&utm_medium=startup-credits-list) | $400 in free credits | Any new customer | Dec 27, 2026 |
 | Amazon Web Services | [Amazon Redshift Serverless free credit](https://startupperks.co/programs/amazon-web-services-redshift-serverless-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free credits ($300, 90 days) | Any new customer | Dec 29, 2026 |
-| Cancer Genomics Cloud | [CGC Free Cloud Credits](https://startupperks.co/programs/cancer-genomics-cloud-cgc-free-cloud-credits?utm_source=github&utm_medium=startup-credits-list) | $300 in cloud credits; up to $1,000 in credits for a collaborative project | Any new customer | Dec 29, 2026 |
+| Cancer Genomics Cloud | [CGC Free Cloud Credits](https://startupperks.co/programs/cancer-genomics-cloud-cgc-free-cloud-credits?utm_source=github&utm_medium=startup-credits-list) | $300 in cloud credits; up to $1,000 in credits for a collaborative project | Any new customer | Dec 30, 2026 |
 | Databento | [Databento Free Credits](https://startupperks.co/programs/databento-databento-free-credits?utm_source=github&utm_medium=startup-credits-list) | $125 in free credits | Any new customer | Dec 30, 2026 |
 | Goldsky | [Goldsky Free Credits](https://startupperks.co/programs/goldsky-goldsky-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in free credits | Any new customer | Dec 30, 2026 |
 | Confluent | [Confluent for Startups](https://startupperks.co/programs/confluent-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to One Year of Confluent Cloud with free product credits | Any startup | Dec 30, 2026 |
-| Pinecone | [Pinecone for Startups](https://startupperks.co/programs/pinecone-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free access to Pinecone's Standard Tier and Pro Support, plus usage credits and discounts | Any startup | Dec 29, 2026 |
+| Pinecone | [Pinecone for Startups](https://startupperks.co/programs/pinecone-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free access to Pinecone's Standard Tier and Pro Support, plus usage credits and discounts | Any startup | Dec 31, 2026 |
 | Snowflake | [Snowflake Startup Program / Startup Accelerator](https://startupperks.co/programs/snowflake-startup-program-startup-accelerator?utm_source=github&utm_medium=startup-credits-list) | Free credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | TigerGraph | [TigerGraph for Startups](https://startupperks.co/programs/tigergraph-for-startups?utm_source=github&utm_medium=startup-credits-list) | 90 days at no license cost + up to 12 months at no license cost within the program allowance | Any startup | Dec 30, 2026 |
 | Turso | [Turso Startup Program](https://startupperks.co/programs/turso-startup-program?utm_source=github&utm_medium=startup-credits-list) | Generous credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
@@ -87,5 +87,5 @@ Approved startups receive $10,000 in Bruin Cloud credits valid for 2 years, a di
 
 ## What does Prisma for Startups offer?
 
-Eligible startups get up to $10,000 toward their Prisma database bill for one year alongside 1:1 guidance from Prisma's database experts. [Prisma: how to get it](https://startupperks.co/programs/prisma-for-startups?utm_source=github&utm_medium=startup-credits-list) (checked Dec 29, 2026).
+Eligible startups get up to $10,000 toward their Prisma database bill for one year alongside 1:1 guidance from Prisma's database experts. [Prisma: how to get it](https://startupperks.co/programs/prisma-for-startups?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
 

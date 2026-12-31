@@ -12,7 +12,7 @@ description: "Speechmatics for startups in 2027: Up to $50k in Speechmatics usag
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
 | Speechmatics | [Speechmatics Startup Program](https://startupperks.co/programs/speechmatics-speechmatics-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $50k in Speechmatics usage credits | Any startup | Dec 30, 2026 |
-| Speechmatics | [Speechmatics free credits](https://startupperks.co/programs/speechmatics-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in credits | Any new customer | Dec 29, 2026 |
+| Speechmatics | [Speechmatics free credits](https://startupperks.co/programs/speechmatics-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in credits | Any new customer | Dec 30, 2026 |
 
 ## How much credit does the Speechmatics Startup Program give?
 

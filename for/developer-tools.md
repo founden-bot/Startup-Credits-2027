@@ -5,7 +5,7 @@ description: "41 credit offers for developer tools in 2027, from Datadog, Dynatr
 
 # Startup credits for developer tools, 2027
 
-**41 offers, 29 of them without an investor. Updated Dec 30, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**41 offers, 29 of them without an investor. Updated Dec 31, 2026. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 
@@ -27,7 +27,7 @@ description: "41 credit offers for developer tools in 2027, from Datadog, Dynatr
 | Devin | [Devin for Startups](https://startupperks.co/programs/devin-for-startups?utm_source=github&utm_medium=startup-credits-list) | $15,000 in credits + a reload match to $50,000 | Early-stage VC-backed startups or bootstrapped startups with significant traction | Dec 28, 2026 |
 | Svix | [Svix for Startups](https://startupperks.co/programs/svix-svix-for-startups?utm_source=github&utm_medium=startup-credits-list) | $12,000 in credits ($1,000/month) valid for 12 months | Any startup | Dec 29, 2026 |
 | Algolia | [Algolia for Startups](https://startupperks.co/programs/algolia-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10,000 in Algolia Credits | Any startup | Dec 30, 2026 |
-| GitHub | [GitHub for Startups](https://startupperks.co/programs/github-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10,000 in GitHub credits for up to 12 months | Startups referred by a partner of the program | Dec 29, 2026 |
+| GitHub | [GitHub for Startups](https://startupperks.co/programs/github-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10,000 in GitHub credits for up to 12 months | Startups referred by a partner of the program | Dec 30, 2026 |
 | Indent | [Indent for Startups](https://startupperks.co/programs/indent-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10k in Indent Credits | Any startup | Dec 29, 2026 |
 | LangChain | [LangSmith for Startups](https://startupperks.co/programs/langsmith-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10K in credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | Luxor Agent Cloud | [Luxor Agent Cloud Startup Program (formerly Tenki)](https://startupperks.co/programs/tenki-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $10K free credits, plus 1:1 match up to $40K | Any startup | Dec 27, 2026 |
@@ -37,21 +37,21 @@ description: "41 credit offers for developer tools in 2027, from Datadog, Dynatr
 | Anchor Browser | [Anchor Startup Program](https://startupperks.co/programs/anchor-browser-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in starting credits<br>Without investors: $1,000 in starting credits plus the Team plan | Teams building browser automation agents | Dec 19, 2026 |
 | Decodo | [Decodo Startup Program](https://startupperks.co/programs/decodo-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $5K in free proxy credits | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | Kernel | [Kernel for Startups](https://startupperks.co/programs/kernel-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in credits (Scale), $750 value (Prototype) | Startups backed by an investor or accelerator | Dec 27, 2026 |
-| Sentry | [Sentry for Startups](https://startupperks.co/programs/sentry-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in credits plus priority support | Any startup | Dec 29, 2026 |
+| Sentry | [Sentry for Startups](https://startupperks.co/programs/sentry-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in credits plus priority support | Any startup | Dec 30, 2026 |
 | Tencent RTC | [Tencent RTC Startups Program](https://startupperks.co/programs/tencent-rtc-startups-program?utm_source=github&utm_medium=startup-credits-list) | Up to $3000 in free Tencent RTC credits | Any new customer | Dec 30, 2026 |
-| DBOS | [DBOS for Startups](https://startupperks.co/programs/dbos-for-startups?utm_source=github&utm_medium=startup-credits-list) | Three months of DBOS Teams for free, a $1,500 value. | Any startup | Dec 29, 2026 |
+| DBOS | [DBOS for Startups](https://startupperks.co/programs/dbos-for-startups?utm_source=github&utm_medium=startup-credits-list) | Three months of DBOS Teams for free, a $1,500 value. | Any startup | Dec 30, 2026 |
 | incident.io | [incident.io for Startups](https://startupperks.co/programs/incidentio-incidentio-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free while small + $1,500 in credits toward Team plan | Any startup | Dec 29, 2026 |
-| Unkey | [Unkey Startups Program](https://startupperks.co/programs/unkey-startups-program?utm_source=github&utm_medium=startup-credits-list) | $1,000 in credits every month for 12 months | Any startup | Dec 29, 2026 |
+| Unkey | [Unkey Startups Program](https://startupperks.co/programs/unkey-startups-program?utm_source=github&utm_medium=startup-credits-list) | $1,000 in credits every month for 12 months | Any startup | Dec 30, 2026 |
 | Base44 | [Base44 for Startups](https://startupperks.co/programs/base44-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free Pro plan for 1 year ($960) or Builder plan for 1 year ($480) | Any startup | Dec 27, 2026 |
 | FastPix | [FastPix Startup Program](https://startupperks.co/programs/fastpix-fastpix-startup-program?utm_source=github&utm_medium=startup-credits-list) | $600 in credits (more with referrals or a VC/accelerator tie-up) | Any startup | Dec 27, 2026 |
 | Amazon Web Services | [Amazon SES free tier credits](https://startupperks.co/programs/amazon-ses-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in AWS Free Tier credits | Any new customer | Dec 29, 2026 |
 | Temporal | [Temporal Cloud free credits](https://startupperks.co/programs/temporal-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free $150 credits for 90 days | Any new customer | Dec 29, 2026 |
 | Postmark | [Postmark Bootstrapper Credit](https://startupperks.co/programs/postmark-bootstrapper-credit?utm_source=github&utm_medium=startup-credits-list) | $75 account credit | Any new customer | Dec 30, 2026 |
 | Agora | [Agora Startup Program](https://startupperks.co/programs/agora-agora-startup-program?utm_source=github&utm_medium=startup-credits-list) | 3-months of promotional minutes | Startups backed by an investor or accelerator | Dec 30, 2026 |
-| Greptile | [Greptile Startup Discount](https://startupperks.co/programs/greptile-startup-discount?utm_source=github&utm_medium=startup-credits-list) | 500 free credits a month for 6 months | Any startup | Dec 29, 2026 |
-| Kiro | [Kiro Startup Credits Program](https://startupperks.co/programs/kiro-startup-credits?utm_source=github&utm_medium=startup-credits-list) | Up to one year’s worth of free Kiro Pro+ credits at three-tiered options | Any startup<br>Ends Dec 31, 2026 | Dec 29, 2026 |
-| Massive | [Massive for Startups](https://startupperks.co/programs/massive-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to 1TB/month of free Web Access API bandwidth for 3 months | Any startup | Dec 29, 2026 |
-| Postman | [Postman for AI-native Startups](https://startupperks.co/programs/postman-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free for 3 months + 25,000 AI Credits | Startups backed by an investor or accelerator | Dec 29, 2026 |
+| Greptile | [Greptile Startup Discount](https://startupperks.co/programs/greptile-startup-discount?utm_source=github&utm_medium=startup-credits-list) | 500 free credits a month for 6 months | Any startup | Dec 30, 2026 |
+| Kiro | [Kiro Startup Credits Program](https://startupperks.co/programs/kiro-startup-credits?utm_source=github&utm_medium=startup-credits-list) | Up to one year’s worth of free Kiro Pro+ credits at three-tiered options | Any startup<br>Ends Dec 31, 2026 | Dec 30, 2026 |
+| Massive | [Massive for Startups](https://startupperks.co/programs/massive-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to 1TB/month of free Web Access API bandwidth for 3 months | Any startup | Dec 30, 2026 |
+| Postman | [Postman for AI-native Startups](https://startupperks.co/programs/postman-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free for 3 months + 25,000 AI Credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
 
 ## How much does Datadog for Startups give?
 

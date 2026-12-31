@@ -5,7 +5,7 @@ description: "72 credit offers for AI and machine learning in 2027, from Zoom, B
 
 # Startup credits for AI and machine learning, 2027
 
-**72 offers, 57 of them without an investor. Updated Dec 30, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**72 offers, 57 of them without an investor. Updated Dec 31, 2026. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 
@@ -33,9 +33,9 @@ description: "72 credit offers for AI and machine learning in 2027, from Zoom, B
 | Novita AI | [Novita AI Startup Program](https://startupperks.co/programs/novita-ai-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in Sandbox credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | Sail Research | [Sail for Startups](https://startupperks.co/programs/sail-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in free credits | Any startup | Dec 30, 2026 |
 | smallest.ai | [smallest.ai Startup Grants](https://startupperks.co/programs/smallest-ai-smallest-ai-startup-grants?utm_source=github&utm_medium=startup-credits-list) | $10,000 in credits for up to 6 months | Any startup | Dec 30, 2026 |
-| Ultralytics | [Ultralytics for Startups](https://startupperks.co/programs/ultralytics-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in Platform credits | Startups backed by an investor or accelerator | Dec 29, 2026 |
+| Ultralytics | [Ultralytics for Startups](https://startupperks.co/programs/ultralytics-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in Platform credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | Hakim AI | [Hakim Startup Program](https://startupperks.co/programs/hakim-ai-startup-program?utm_source=github&utm_medium=startup-credits-list) | $6,000 in Hakim credits | Any startup | Dec 30, 2026 |
-| ElevenLabs | [ElevenLabs Startup Grants](https://startupperks.co/programs/elevenlabs-startup-grants?utm_source=github&utm_medium=startup-credits-list) | 33,000,000 characters (over 680 hours of Agents usage), more than $5,500+ in value, free for 12 months | Any startup | Dec 29, 2026 |
+| ElevenLabs | [ElevenLabs Startup Grants](https://startupperks.co/programs/elevenlabs-startup-grants?utm_source=github&utm_medium=startup-credits-list) | 33,000,000 characters (over 680 hours of Agents usage), more than $5,500+ in value, free for 12 months | Any startup | Dec 30, 2026 |
 | Corti | [Corti for Startups](https://startupperks.co/programs/corti-corti-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in credits, valid for 12 months | Any startup | Dec 30, 2026 |
 | Isaacus | [Isaacus Startup Program](https://startupperks.co/programs/isaacus-isaacus-startup-program?utm_source=github&utm_medium=startup-credits-list) | US$5,000 in free API credits + 50% discount on model usage for the first twelve months; one year of free Isaacus priority technical support | Any startup | Dec 30, 2026 |
 | Keenable | [Keenable AI Startups program](https://startupperks.co/programs/keenable-ai-startups-program?utm_source=github&utm_medium=startup-credits-list) | $5,000 in Keenable credits | Any new customer | Dec 30, 2026 |
@@ -43,8 +43,8 @@ description: "72 credit offers for AI and machine learning in 2027, from Zoom, B
 | Rime | [Rime for Startups (YC deal)](https://startupperks.co/programs/rime-rime-for-startups-yc-deal?utm_source=github&utm_medium=startup-credits-list) | $5,000 in API credits over the first year | Startups in an accelerator | Dec 30, 2026 |
 | Callin.io | [Callin.io for Startups](https://startupperks.co/programs/callin-io-for-startups?utm_source=github&utm_medium=startup-credits-list) | $3,000 in usage credit for three months | Any startup | Dec 29, 2026 |
 | Keum | [keum.ai Startup Program](https://startupperks.co/programs/keum-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $3,000 in credits, 3 months free | Any startup | Dec 29, 2026 |
-| OpenRouter | [OpenRouter for Startups](https://startupperks.co/programs/openrouter-openrouter-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $3,000 in universal inference credits + 0% processing fees for 12 months | Startups referred by a partner of the program | Dec 29, 2026 |
-| pyannoteAI | [pyannoteAI Startup Program](https://startupperks.co/programs/pyannoteai-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $3,000 in API credits for 12 months | Any startup | Dec 29, 2026 |
+| OpenRouter | [OpenRouter for Startups](https://startupperks.co/programs/openrouter-openrouter-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $3,000 in universal inference credits + 0% processing fees for 12 months | Startups referred by a partner of the program | Dec 30, 2026 |
+| pyannoteAI | [pyannoteAI Startup Program](https://startupperks.co/programs/pyannoteai-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $3,000 in API credits for 12 months | Any startup | Dec 30, 2026 |
 | Exa | [Exa for Startups](https://startupperks.co/programs/exa-for-startups?utm_source=github&utm_medium=startup-credits-list) | $2.5k in credits on approval + $5k in credits, unlocked as you reload | Any new customer | Dec 30, 2026 |
 | Layercode | [Layercode Startup Program](https://startupperks.co/programs/layercode-startup-program?utm_source=github&utm_medium=startup-credits-list) | $2,000 in Layercode credits | Any startup | Dec 30, 2026 |
 | LlamaIndex | [LlamaCloud Startup Program](https://startupperks.co/programs/llamaindex-startups?utm_source=github&utm_medium=startup-credits-list) | $2K in credits | First-time customers with $250K to $50M raised | Dec 30, 2026 |
@@ -67,9 +67,9 @@ description: "72 credit offers for AI and machine learning in 2027, from Zoom, B
 | E2B | [E2B Hobby tier](https://startupperks.co/programs/e2b-free-plan?utm_source=github&utm_medium=startup-credits-list) | $100 one-time usage credit | Any new customer | Dec 30, 2026 |
 | EmberCloud | [EmberCloud for Startups](https://startupperks.co/programs/embercloud-for-startups?utm_source=github&utm_medium=startup-credits-list) | $100 in free API credits upon approval | Any new customer | Dec 30, 2026 |
 | Extend.ai | [Extend AI Pay As You Go](https://startupperks.co/programs/extend-ai-free-credits?utm_source=github&utm_medium=startup-credits-list) | 10k credits ($100) free | Any new customer | Dec 29, 2026 |
-| Speechmatics | [Speechmatics free credits](https://startupperks.co/programs/speechmatics-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in credits | Any new customer | Dec 29, 2026 |
+| Speechmatics | [Speechmatics free credits](https://startupperks.co/programs/speechmatics-free-credits?utm_source=github&utm_medium=startup-credits-list) | $100 in credits | Any new customer | Dec 30, 2026 |
 | Lindy | [Lindy free trial credits](https://startupperks.co/programs/lindy-free-trial-credits?utm_source=github&utm_medium=startup-credits-list) | $50 in free credits | Any new customer | Dec 30, 2026 |
-| Nanonets | [Nanonets Free Credits](https://startupperks.co/programs/nanonets-nanonets-free-credits?utm_source=github&utm_medium=startup-credits-list) | $50 in free credits | Any new customer | Dec 29, 2026 |
+| Nanonets | [Nanonets Free Credits](https://startupperks.co/programs/nanonets-nanonets-free-credits?utm_source=github&utm_medium=startup-credits-list) | $50 in free credits | Any new customer | Dec 31, 2026 |
 | Voicegain | [Voicegain Free Credits](https://startupperks.co/programs/voicegain-voicegain-free-credits?utm_source=github&utm_medium=startup-credits-list) | $50 in platform credit | Any new customer | Dec 30, 2026 |
 | AssemblyAI | [AssemblyAI Startup Program](https://startupperks.co/programs/assemblyai-startup-program?utm_source=github&utm_medium=startup-credits-list) | 12 months of recurring free credits and discounted startup pricing | Any startup | Dec 30, 2026 |
 | Cartesia | [Cartesia Startups Grant](https://startupperks.co/programs/cartesia-startups-grant?utm_source=github&utm_medium=startup-credits-list) | 12 months on Scale, with 8 million shared Sonic and Ink credits each month, plus $299 per month in Managed Agents credits | Any startup | Dec 30, 2026 |
@@ -77,20 +77,20 @@ description: "72 credit offers for AI and machine learning in 2027, from Zoom, B
 | Fireworks AI | [Fireworks for Startups](https://startupperks.co/programs/fireworks-for-startups?utm_source=github&utm_medium=startup-credits-list) | Build Credits and options for higher rate limits | Any startup | Dec 30, 2026 |
 | Future AGI | [Future AGI Startup Program v2.0](https://startupperks.co/programs/future-agi-startup-program?utm_source=github&utm_medium=startup-credits-list) | Free credits + 6 months on a paid plan | Any startup | Dec 27, 2026 |
 | Gradium | [Gradium Startup Program](https://startupperks.co/programs/gradium-startup-program?utm_source=github&utm_medium=startup-credits-list) | 54M credits (over $2,000), 6 months | Startups backed by an investor or accelerator | Dec 28, 2026 |
-| NVIDIA | [NVIDIA Inception](https://startupperks.co/programs/nvidia-inception?utm_source=github&utm_medium=startup-credits-list) | Free program with preferred pricing, free self-paced courses, discounted workshops, free cloud credits, and exclusive partner offers | Any registered company | Dec 29, 2026 |
+| NVIDIA | [NVIDIA Inception](https://startupperks.co/programs/nvidia-inception?utm_source=github&utm_medium=startup-credits-list) | Free program with preferred pricing, free self-paced courses, discounted workshops, free cloud credits, and exclusive partner offers | Any registered company | Dec 30, 2026 |
 | OpenAI | [OpenAI for Startups](https://startupperks.co/programs/openai-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free API credits, rate limit upgrades, and time with our solutions engineers or other technical team members | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | Qualcomm | [Qualcomm Scaler Startup Program](https://startupperks.co/programs/qualcomm-scaler-startup-program?utm_source=github&utm_medium=startup-credits-list) | Access to Qualcomm based developer solutions including Dragonwing™ IoT platforms, Qualcomm® Cloud AI credits. | Any startup | Dec 29, 2026 |
 | Sandscale | [Sandscale Startup Credits](https://startupperks.co/programs/sandscale-startup-credits?utm_source=github&utm_medium=startup-credits-list) | Credit or discount, set for each startup | Any startup | Dec 24, 2026 |
 | Tavily | [Tavily for Startups](https://startupperks.co/programs/tavily-for-startups?utm_source=github&utm_medium=startup-credits-list) | 100k Tavily API credits for 6 months | Startups backed by an investor or accelerator | Dec 30, 2026 |
-| Z.ai | [Z.ai Startups Program](https://startupperks.co/programs/z-ai-z-ai-startups-program?utm_source=github&utm_medium=startup-credits-list) | Up to 1B tokens in free API credits | Any startup | Dec 29, 2026 |
+| Z.ai | [Z.ai Startups Program](https://startupperks.co/programs/z-ai-z-ai-startups-program?utm_source=github&utm_medium=startup-credits-list) | Up to 1B tokens in free API credits | Any startup | Dec 30, 2026 |
 
 ## How much does Zoom AI Launchpad give?
 
 Up to $150,000 in credits, in three tiers of $5,000, $50,000 and $150,000. Zoom decides which tier you get. [Zoom: how to get it](https://startupperks.co/programs/zoom-ai-launchpad?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
 
-## How much credit does the BytePlus AI Startups Accelerator include?
+## Is there a BytePlus promo code or startup credit program?
 
-BytePlus lists up to $100,000 USD in cloud coupons alongside $6.5K in voice AI model credits, 10B+ tokens in LLM credits, and $137K+ in cloud resource subsidies. [BytePlus: how to get it](https://startupperks.co/programs/byteplus-ai-startups-accelerator?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+No self-serve promo code is listed. Eligible startups apply to the BytePlus AI Startups Accelerator for up to $100,000 USD in cloud coupons, $6.5K in voice AI credits, and 10B+ LLM tokens. [BytePlus: how to get it](https://startupperks.co/programs/byteplus-ai-startups-accelerator?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
 
 ## How much credit does the Deepgram Startup Program provide?
 

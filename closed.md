@@ -5,7 +5,7 @@ description: "Startup programs people still ask for that take nobody now, with w
 
 # Startup programs that are paused, closed or gone, 2027
 
-**Programs people still ask for that you cannot join today. Updated Dec 30, 2026.**
+**Programs people still ask for that you cannot join today. Updated Dec 31, 2026.**
 
 [All startup credits](README.md)
 
@@ -18,15 +18,15 @@ description: "Startup programs people still ask for that take nobody now, with w
 | CAMB.AI | [CAMB.AI Startup Program](https://startupperks.co/programs/camb-ai-camb-ai-startup-program?utm_source=github&utm_medium=startup-credits-list) | Speech AI credits (applications paused) | Paused | Nov 21, 2026 |
 | Cleura | [Cleura Startup Program](https://startupperks.co/programs/cleura-cleura-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to €20,000 in free credits | Paused | Oct 24, 2026 |
 | Cloudways | [Cloudways Startup Program](https://startupperks.co/programs/cloudways-cloudways-startup-program?utm_source=github&utm_medium=startup-credits-list) | Cloudways Platform credit worth $50,000 | Paused | Dec 30, 2026 |
-| Coda | [Coda for Startups](https://startupperks.co/programs/coda-for-startups?utm_source=github&utm_medium=startup-credits-list) | 6 months of free Team plan + free unlimited Coda AI through one of our partners | Paused | Dec 29, 2026 |
+| Coda | [Coda for Startups](https://startupperks.co/programs/coda-for-startups?utm_source=github&utm_medium=startup-credits-list) | 6 months of free Team plan + free unlimited Coda AI through one of our partners | Paused | Dec 30, 2026 |
 | DigitalOcean | [DigitalOcean Hatch](https://startupperks.co/programs/digitalocean-hatch?utm_source=github&utm_medium=startup-credits-list) | Credits vary by partner | Paused | Oct 27, 2026 |
 | Gladia | [Gladia Startup Studio](https://startupperks.co/programs/gladia-startup-studio?utm_source=github&utm_medium=startup-credits-list) | $3,000 in credits for 12 months; $3,500 in credits for VC Partner referrals | Closed | Dec 30, 2026 |
-| HeyGen | [HeyGen Founders Program](https://startupperks.co/programs/heygen-heygen-founders-program?utm_source=github&utm_medium=startup-credits-list) | Unlimited credits for six months + coaching, distribution, and unrestricted access to every HeyGen feature | Closed | Dec 29, 2026 |
+| HeyGen | [HeyGen Founders Program](https://startupperks.co/programs/heygen-heygen-founders-program?utm_source=github&utm_medium=startup-credits-list) | Unlimited credits for six months + coaching, distribution, and unrestricted access to every HeyGen feature | Closed | Dec 30, 2026 |
 | Manus | [Manus for Startups](https://startupperks.co/programs/manus-manus-for-startups?utm_source=github&utm_medium=startup-credits-list) | 6 months of Manus Team (up to 20 seats, valued at $4,800) | Paused | Dec 30, 2026 |
 | Nebius | [Nebius for Startups](https://startupperks.co/programs/nebius-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $50,000 in credits for Nebius AI Cloud or Token Factory | Paused | Dec 30, 2026 |
 | Nebius | [Nebius AI Lift for Startups](https://startupperks.co/programs/nebius-ai-lift?utm_source=github&utm_medium=startup-credits-list) | $5K credits + up to $150K in compute savings | Paused | Nov 23, 2026 |
 | Rails Cloud | [Rails Cloud Startup Program](https://startupperks.co/programs/rails-cloud-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in cloud credits | Paused | Dec 30, 2026 |
-| Runway | [Runway Builders](https://startupperks.co/programs/runway-runway-builders?utm_source=github&utm_medium=startup-credits-list) | Up to 500k free API credits | Closed | Dec 29, 2026 |
+| Runway | [Runway Builders](https://startupperks.co/programs/runway-runway-builders?utm_source=github&utm_medium=startup-credits-list) | Up to 500k free API credits | Closed | Dec 30, 2026 |
 | Selectel | [Selectel Startup Grant (and AI Project Support)](https://startupperks.co/programs/selectel-selectel-startup-grant-and-ai-project-support?utm_source=github&utm_medium=startup-credits-list) | Up to 1,000,000 rubles in bonuses over 12 months via a 30% monthly cashback mechanism. | Closed | Nov 13, 2026 |
 | Serverspace | [Serverspace Startup Program](https://startupperks.co/programs/serverspace-startup-program?utm_source=github&utm_medium=startup-credits-list) | $10,000 in cloud credits | Paused | Dec 30, 2026 |
 | Thesys | [Thesys Startup Program](https://startupperks.co/programs/thesys-thesys-startup-program?utm_source=github&utm_medium=startup-credits-list) | Upto $1000 in Credits | Paused | Dec 30, 2026 |
