@@ -13,9 +13,9 @@ description: "6 credit offers for security, legal and HR in 2027, from ComplyCub
 |---|---|---|---|---|
 | ComplyCube | [ComplyCube Startup Program](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $50,000 in platform credits, plus discounted pricing and guided onboarding | Any startup | Dec 31, 2026 |
 | JumpCloud | [JumpCloud for Startups (AWS Activate)](https://startupperks.co/programs/jumpcloud-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in JumpCloud credits | Any startup | Dec 27, 2026 |
-| Youverify | [YV Startup Program](https://startupperks.co/programs/youverify-yv-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $2,000 free Youverify OS credits | Startups between 6 months and 5 years old | Dec 30, 2026 |
+| Youverify | [YV Startup Program](https://startupperks.co/programs/youverify-yv-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $2,000 free Youverify OS credits | Startups between 6 months and 5 years old | Jan 1, 2027 |
 | Indeed | [Indeed Sponsored Job credit](https://startupperks.co/programs/indeed-sponsored-job-credit?utm_source=github&utm_medium=startup-credits-list) | $200 job posting credit for new US advertisers | Any new customer | Dec 30, 2026 |
-| secuveri | [secuveri Startup Program](https://startupperks.co/programs/secuveri-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to CHF 5,000 in verification credits + 50% off in year two | Any startup | Dec 31, 2026 |
+| secuveri | [secuveri Startup Program](https://startupperks.co/programs/secuveri-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to CHF 5,000 in verification credits + 50% off in year two | Any startup | Jan 1, 2027 |
 | Signzy | [Signzy for Startups](https://startupperks.co/programs/signzy-signzy-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free Credits Worth 5,000 INR for Signzy's API sandbox + startup-friendly rates | Any startup | Dec 31, 2026 |
 
 ## What tracks does the ComplyCube Startup Program offer?
