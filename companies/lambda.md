@@ -5,13 +5,13 @@ description: "Lambda for startups in 2027: Up to $5,000 in cloud credits. Who ca
 
 # Lambda startup credits, 2027
 
-**Checked Dec 30, 2026.**
+**Checked Dec 31, 2026.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| Lambda | [Lambda Research Grant](https://startupperks.co/programs/lambda-research-grant?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in cloud credits | Any new customer | Dec 30, 2026 |
+| Lambda | [Lambda Research Grant](https://startupperks.co/programs/lambda-research-grant?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in cloud credits | Any new customer | Dec 31, 2026 |
 | Lambda | [Lambda Cloud Credits for NVIDIA Inception Members](https://startupperks.co/programs/lambda-for-startups-cloud-credits?utm_source=github&utm_medium=startup-credits-list) | $1,000 in cloud credits | Any startup | Dec 30, 2026 |
 
 ## How much GPU credit does Lambda offer NVIDIA Inception startups?

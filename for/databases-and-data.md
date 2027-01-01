@@ -5,7 +5,7 @@ description: "29 credit offers for databases and data in 2027, from Databricks, 
 
 # Startup credits for databases and data, 2027
 
-**29 offers, 19 of them without an investor. Updated Dec 31, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**29 offers, 19 of them without an investor. Updated Jan 1, 2027. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 
@@ -37,9 +37,9 @@ description: "29 credit offers for databases and data in 2027, from Databricks, 
 | Confluent | [Confluent for Startups](https://startupperks.co/programs/confluent-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to One Year of Confluent Cloud with free product credits | Any startup | Dec 31, 2026 |
 | Pinecone | [Pinecone for Startups](https://startupperks.co/programs/pinecone-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free access to Pinecone's Standard Tier and Pro Support, plus usage credits and discounts | Any startup | Dec 31, 2026 |
 | Snowflake | [Snowflake Startup Program / Startup Accelerator](https://startupperks.co/programs/snowflake-startup-program-startup-accelerator?utm_source=github&utm_medium=startup-credits-list) | Free credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
-| TigerGraph | [TigerGraph for Startups](https://startupperks.co/programs/tigergraph-for-startups?utm_source=github&utm_medium=startup-credits-list) | 90 days at no license cost + up to 12 months at no license cost within the program allowance | Any startup | Dec 30, 2026 |
-| Turso | [Turso Startup Program](https://startupperks.co/programs/turso-startup-program?utm_source=github&utm_medium=startup-credits-list) | Generous credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
-| Veridion | [Veridion Startup Program](https://startupperks.co/programs/veridion-veridion-startup-program?utm_source=github&utm_medium=startup-credits-list) | 30,000 API credits, valid for up to 3 months | Any registered company | Dec 30, 2026 |
+| TigerGraph | [TigerGraph for Startups](https://startupperks.co/programs/tigergraph-for-startups?utm_source=github&utm_medium=startup-credits-list) | 90 days at no license cost + up to 12 months at no license cost within the program allowance | Any startup | Dec 31, 2026 |
+| Turso | [Turso Startup Program](https://startupperks.co/programs/turso-startup-program?utm_source=github&utm_medium=startup-credits-list) | Generous credits | Startups backed by an investor or accelerator | Dec 31, 2026 |
+| Veridion | [Veridion Startup Program](https://startupperks.co/programs/veridion-veridion-startup-program?utm_source=github&utm_medium=startup-credits-list) | 30,000 API credits, valid for up to 3 months | Any registered company | Dec 31, 2026 |
 
 ## How much are the Databricks startup credits?
 

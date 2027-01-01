@@ -5,7 +5,7 @@ description: "6 credit offers for banking and payments in 2027, from Stripe, Soc
 
 # Startup credits for banking and payments, 2027
 
-**6 offers, 4 of them without an investor. Updated Dec 31, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**6 offers, 4 of them without an investor. Updated Jan 1, 2027. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 

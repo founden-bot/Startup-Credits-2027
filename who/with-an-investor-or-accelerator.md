@@ -5,7 +5,7 @@ description: "51 startup credit programs that ask for an investor, an accelerato
 
 # Startup credits for startups with investors or an accelerator, 2027
 
-**51 programs that ask for an investor, an accelerator or a partner's referral. Updated Dec 31, 2026. Every program here was open when we last read its page, on the day in the last column.**
+**51 programs that ask for an investor, an accelerator or a partner's referral. Updated Jan 1, 2027. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md) · [Programs that need no investor](no-investors-needed.md)
 
@@ -48,7 +48,7 @@ description: "51 startup credit programs that ask for an investor, an accelerato
 | FlexAI | [FlexAI Startup Program](https://startupperks.co/programs/flexai-flexai-startup-program?utm_source=github&utm_medium=startup-credits-list) | $1,000 Token Factory credit + 50%/30% off | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | Requesty | [Requesty Startup Program](https://startupperks.co/programs/requesty-startup-program?utm_source=github&utm_medium=startup-credits-list) | $1,000 credits + 6 months no gateway fee | Startups backed by an investor or accelerator | Dec 27, 2026 |
 | Mixedbread | [Mixedbread for Startups](https://startupperks.co/programs/mixedbread-mixedbread-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $250 in one-time credits | Startups backed by an investor or accelerator | Dec 31, 2026 |
-| Agora | [Agora Startup Program](https://startupperks.co/programs/agora-agora-startup-program?utm_source=github&utm_medium=startup-credits-list) | 3-months of promotional minutes | Startups backed by an investor or accelerator | Dec 30, 2026 |
+| Agora | [Agora Startup Program](https://startupperks.co/programs/agora-agora-startup-program?utm_source=github&utm_medium=startup-credits-list) | 3-months of promotional minutes | Startups backed by an investor or accelerator | Dec 31, 2026 |
 | Airwallex | [Airwallex for Startups (US)](https://startupperks.co/programs/airwallex-for-startups-us?utm_source=github&utm_medium=startup-credits-list) | 10% cashback for the first 90 days, 2% after; payment or FX fees waived on first $25M processed or on first $10M in FX. | Startups backed by an investor or accelerator | Dec 31, 2026 |
 | Cloudvisor | [AWS credits and discounts through Cloudvisor](https://startupperks.co/programs/cloudvisor-aws-credits-and-discounts?utm_source=github&utm_medium=startup-credits-list) | 3% off AWS usage | Teams billing AWS usage through Cloudvisor | Dec 19, 2026 |
 | DeepInfra | [DeepInfra DeepStart](https://startupperks.co/programs/deepinfra-deepinfra-deepstart?utm_source=github&utm_medium=startup-credits-list) | \~50,000,000,000 free tokens | $250K to $10M raised | Dec 31, 2026 |
@@ -61,4 +61,4 @@ description: "51 startup credit programs that ask for an investor, an accelerato
 | Snowflake | [Snowflake Startup Program / Startup Accelerator](https://startupperks.co/programs/snowflake-startup-program-startup-accelerator?utm_source=github&utm_medium=startup-credits-list) | Free credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | Stripe | [Stripe Startups Program](https://startupperks.co/programs/stripe-startups-program?utm_source=github&utm_medium=startup-credits-list) | Waived processing fee offers or fee credit offers | Startups backed by an investor or accelerator | Dec 31, 2026 |
 | Tavily | [Tavily for Startups](https://startupperks.co/programs/tavily-for-startups?utm_source=github&utm_medium=startup-credits-list) | 100k Tavily API credits for 6 months | Startups backed by an investor or accelerator | Dec 31, 2026 |
-| Turso | [Turso Startup Program](https://startupperks.co/programs/turso-startup-program?utm_source=github&utm_medium=startup-credits-list) | Generous credits | Startups backed by an investor or accelerator | Dec 30, 2026 |
+| Turso | [Turso Startup Program](https://startupperks.co/programs/turso-startup-program?utm_source=github&utm_medium=startup-credits-list) | Generous credits | Startups backed by an investor or accelerator | Dec 31, 2026 |

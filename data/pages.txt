@@ -103,7 +103,6 @@ https://founden-bot.github.io/Startup-Credits-2027/companies/cloudvisor.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/clowdey.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/confluent.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/deepinfra.html
-https://founden-bot.github.io/Startup-Credits-2027/companies/kiro.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/modal.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/nvidia.html
 https://founden-bot.github.io/Startup-Credits-2027/companies/pinecone.html

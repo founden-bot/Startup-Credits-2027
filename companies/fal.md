@@ -12,7 +12,7 @@ description: "fal for startups in 2027: Up to $50K credits. Who can get it and h
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
 | fal | [fal Startup Deals (a16z / Entrepreneur First partners)](https://startupperks.co/programs/fal-startup-deals-a16z-entrepreneur-first-partners?utm_source=github&utm_medium=startup-credits-list) | Up to $50K credits | Startups referred by a partner of the program | Dec 31, 2026 |
-| fal | [fal Startup Program](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) | Start at $1,000 and grow to $5,000 in credits | Any startup | Dec 30, 2026 |
+| fal | [fal Startup Program](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) | Start at $1,000 and grow to $5,000 in credits | Any startup | Dec 31, 2026 |
 
 ## How much serverless credit does fal's a16z deal provide?
 
@@ -28,13 +28,13 @@ a16z portfolio companies, verified by requesting access with a company email add
 
 ## Does fal have a startup program with credits?
 
-Yes, for teams in Europe and Asia. fal's Startup Program starts approved teams at $1,000 in credits and grows to $5,000 as their usage on fal scales. [fal: how to get it](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Yes, for teams in Europe and Asia. fal's Startup Program starts approved teams at $1,000 in credits and grows to $5,000 as their usage on fal scales. [fal: how to get it](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## How much are the fal startup credits?
 
-Every approved team starts with the Startup pack of $1,000. The Scale pack of $2,500 unlocks at $1,000 a month in spend on fal, and the Growth pack of $5,000 at $2,500 a month, each added on request. [fal: how to get it](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Every approved team starts with the Startup pack of $1,000. The Scale pack of $2,500 unlocks at $1,000 a month in spend on fal, and the Growth pack of $5,000 at $2,500 a month, each added on request. [fal: how to get it](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
 ## Who qualifies for the fal Startup Program?
 
-Teams based in Europe and Asia that can show a proven track record (real users, meaningful traction or revenue) or that are backed by an institutional investor. VC backing is one way in, not the only one. [fal: how to get it](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 30, 2026).
+Teams based in Europe and Asia that can show a proven track record (real users, meaningful traction or revenue) or that are backed by an institutional investor. VC backing is one way in, not the only one. [fal: how to get it](https://startupperks.co/programs/fal-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
 
