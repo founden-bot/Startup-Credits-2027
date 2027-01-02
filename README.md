@@ -11,6 +11,8 @@ The largest figure in an advert is rarely what a startup without investors gets,
 - [Startup credits without investors](who/no-investors-needed.md) (135)
 - [Credits for startups with an investor or accelerator](who/with-an-investor-or-accelerator.md) (51)
 - [Free credit for any new account](who/any-new-customer.md) (53)
+- [Newly incorporated in January 2027: cloud credits, banking and first-week eligibility](newly-incorporated-2027.md)
+- [2027 Cloud and AI-infra credits vs. free tiers (bootstrapped vs. funded)](cloud-ai-credits-2027.md)
 - [Paused, closed or gone](closed.md): Claude for Startups, DigitalOcean Hatch and others people still ask for
 - [See which ones fit your startup](https://startupperks.co/stack?utm_source=github&utm_medium=startup-credits-list), free, from one sentence about it
 
