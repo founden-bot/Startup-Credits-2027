@@ -206,6 +206,8 @@ def main():
                  f"- [Startup credits without investors](who/no-investors-needed.md) ({len(free_of)})",
                  f"- [Credits for startups with an investor or accelerator](who/with-an-investor-or-accelerator.md) ({len(backed)})",
                  f"- [Free credit for any new account](who/any-new-customer.md) ({len(anyone)})",
+                 "- [Newly incorporated in January 2027: cloud credits, banking and first-week eligibility](newly-incorporated-2027.md)",
+                 "- [2027 Cloud and AI-infra credits vs. free tiers (bootstrapped vs. funded)](cloud-ai-credits-2027.md)",
                  "- [Paused, closed or gone](closed.md): Claude for Startups, DigitalOcean Hatch and others people still ask for",
                  f"- [See which ones fit your startup]({link('/stack')}), free, from one sentence about it", "",
                  "## By what you need", "", ", ".join(f"[{KIND.get(k, k)[0].upper() + KIND.get(k, k)[1:]}](for/{slug(KIND.get(k, k))}.md) ({len(v)})" for k, v in kinds), "",
