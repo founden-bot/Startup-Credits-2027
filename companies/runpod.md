@@ -5,14 +5,14 @@ description: "Runpod for startups in 2027: $1,000 in credits (Starter Tier). Who
 
 # Runpod startup credits, 2027
 
-**Checked Jan 1, 2027.**
+**Checked Jan 2, 2027.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
 | Runpod | [Runpod Startup Program](https://startupperks.co/programs/runpod-startup-program?utm_source=github&utm_medium=startup-credits-list) | $1,000 in credits (Starter Tier); $25,000 in bonus credits on a $50,000 upfront commitment (Growth Tier) | Any startup | Jan 1, 2027 |
-| Runpod | [Runpod bonus credit for new accounts](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) | $5-$500 bonus credits for non-European customers; fixed $5 bonus for European customers | Any new customer | Dec 31, 2026 |
+| Runpod | [Runpod bonus credit for new accounts](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) | $5-$500 bonus credits for non-European customers; fixed $5 bonus for European customers | Any new customer | Jan 2, 2027 |
 
 ## What Runpod products can startup credits pay for?
 
@@ -28,13 +28,13 @@ Starter credits come as a code by email, Venture credits are added once Runpod c
 
 ## Is there a Runpod referral code or promo code?
 
-Runpod publishes no promo code. Its referral links are the route to free credit: "Bonus credits for both you and your referral after they load $10 on their account." Outside Europe the bonus is "a random weighted bonus between $5 and $500"; "European customers receive a fixed $5 bonus." [Runpod: how to get it](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+Runpod publishes no promo code. Its referral links are the route to free credit: "Bonus credits for both you and your referral after they load $10 on their account." Outside Europe the bonus is "a random weighted bonus between $5 and $500"; "European customers receive a fixed $5 bonus." [Runpod: how to get it](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) (checked Jan 2, 2027).
 
 ## Who gets the Runpod referral bonus?
 
-A brand-new user who signs up through a referral link with Google: "They must sign up using Google SSO.", must be "a first-time Runpod user" (a deleted account on the same email counts), and must load at least $10. "The bonus credits are awarded only after this minimum $10 load." [Runpod: how to get it](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+A brand-new user who signs up through a referral link with Google: "They must sign up using Google SSO.", must be "a first-time Runpod user" (a deleted account on the same email counts), and must load at least $10. "The bonus credits are awarded only after this minimum $10 load." [Runpod: how to get it](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) (checked Jan 2, 2027).
 
 ## How much does Runpod cost?
 
-Runpod is prepaid and "All compute and storage charges are billed per second, with no fees for data transfer." On Runpod's GPU pages on December 18, 2026, Secure Cloud on-demand pricing is $4.39 an hour for an H100 SXM, $2.09 for an A100 PCIe and $0.89 for an RTX 4090 (Community Cloud rates are no longer listed on those GPU pages). [Runpod: how to get it](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+Runpod is prepaid and "All compute and storage charges are billed per second, with no fees for data transfer." On Runpod's GPU pages on December 18, 2026, Secure Cloud on-demand pricing is $4.39 an hour for an H100 SXM, $2.09 for an A100 PCIe and $0.89 for an RTX 4090 (Community Cloud rates are no longer listed on those GPU pages). [Runpod: how to get it](https://startupperks.co/programs/runpod-referral-bonus-credit?utm_source=github&utm_medium=startup-credits-list) (checked Jan 2, 2027).
 

@@ -5,14 +5,14 @@ description: "Daytona for startups in 2027: Start with $10K in compute credits a
 
 # Daytona startup credits, 2027
 
-**Checked Jan 1, 2027.**
+**Checked Jan 2, 2027.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
 | Daytona | [Daytona Startup Program](https://startupperks.co/programs/daytona-daytona-startup-program?utm_source=github&utm_medium=startup-credits-list) | Start with $10K in compute credits and unlock more as you grow | Startups building with Daytona sandboxes | Jan 1, 2027 |
-| Daytona | [Daytona free compute](https://startupperks.co/programs/daytona-free-plan?utm_source=github&utm_medium=startup-credits-list) | $100 in free compute for verifying email + $100 for adding a card | Any new customer | Jan 1, 2027 |
+| Daytona | [Daytona free compute](https://startupperks.co/programs/daytona-free-plan?utm_source=github&utm_medium=startup-credits-list) | $100 in free compute for verifying email + $100 for adding a card | Any new customer | Jan 2, 2027 |
 
 ## How much credit does the Daytona Startup Program provide?
 
