@@ -5,7 +5,7 @@ description: "7 credit offers for marketing and sales software in 2027, from App
 
 # Startup credits for marketing and sales software, 2027
 
-**7 offers, 6 of them without an investor. Updated Jan 1, 2027. Every program here was open when we last read its page, on the day in the last column.**
+**7 offers, 6 of them without an investor. Updated Jan 2, 2027. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 

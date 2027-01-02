@@ -5,23 +5,23 @@ description: "ComplyCube for startups in 2027: Up to $50,000 in platform credits
 
 # ComplyCube startup credits, 2027
 
-**Checked Dec 31, 2026.**
+**Checked Jan 1, 2027.**
 
 [All startup credits](../README.md)
 
 | Company | Program | What you get | Who can get it | Checked |
 |---|---|---|---|---|
-| ComplyCube | [ComplyCube Startup Program](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $50,000 in platform credits, plus discounted pricing and guided onboarding | Any startup | Dec 31, 2026 |
+| ComplyCube | [ComplyCube Startup Program](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $50,000 in platform credits, plus discounted pricing and guided onboarding | Any startup | Jan 1, 2027 |
 
 ## What tracks does the ComplyCube Startup Program offer?
 
-ComplyCube matches startups to one of three tracks based on stage and funding: Builder Track (MVP and launch), Launch Track (funded or accelerator-backed teams gaining traction), and Scale Track (international or enterprise expansion). [ComplyCube: how to get it](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+ComplyCube matches startups to one of three tracks based on stage and funding: Builder Track (MVP and launch), Launch Track (funded or accelerator-backed teams gaining traction), and Scale Track (international or enterprise expansion). [ComplyCube: how to get it](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Jan 1, 2027).
 
 ## What benefits do approved ComplyCube startups receive?
 
-Eligible startups receive discounted pricing, platform credits to reduce upfront verification costs, and dedicated technical and compliance onboarding assistance. [ComplyCube: how to get it](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+Eligible startups receive discounted pricing, platform credits to reduce upfront verification costs, and dedicated technical and compliance onboarding assistance. [ComplyCube: how to get it](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Jan 1, 2027).
 
 ## Which countries does ComplyCube's KYC and KYB verification cover?
 
-ComplyCube supports user and business verification across 220+ countries and territories, with both API/SDK integrations and hosted onboarding flows. [ComplyCube: how to get it](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+ComplyCube supports user and business verification across 220+ countries and territories, with both API/SDK integrations and hosted onboarding flows. [ComplyCube: how to get it](https://startupperks.co/programs/complycube-complycube-startup-program?utm_source=github&utm_medium=startup-credits-list) (checked Jan 1, 2027).
 

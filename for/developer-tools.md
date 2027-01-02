@@ -5,7 +5,7 @@ description: "40 credit offers for developer tools in 2027, from Datadog, Dynatr
 
 # Startup credits for developer tools, 2027
 
-**40 offers, 28 of them without an investor. Updated Jan 1, 2027. Every program here was open when we last read its page, on the day in the last column.**
+**40 offers, 28 of them without an investor. Updated Jan 2, 2027. Every program here was open when we last read its page, on the day in the last column.**
 
 [All startup credits](../README.md)
 
@@ -18,10 +18,10 @@ description: "40 credit offers for developer tools in 2027, from Datadog, Dynatr
 | Confidence by Spotify | [Confidence Early-Stage Startup Program](https://startupperks.co/programs/confidence-by-spotify-confidence-early-stage-startup-program?utm_source=github&utm_medium=startup-credits-list) | Credits worth up to $75,000 | Any startup | Jan 1, 2027 |
 | Retool | [Retool for Startups](https://startupperks.co/programs/retool-for-startups?utm_source=github&utm_medium=startup-credits-list) | 1 year free (up to $60K) | Any startup | Dec 27, 2026 |
 | PostHog | [PostHog for Startups](https://startupperks.co/programs/posthog-for-startups?utm_source=github&utm_medium=startup-credits-list) | $50,000 in PostHog credits, exclusive merch, and partner perks worth $12,000+ | Any startup | Jan 1, 2027 |
-| Statsig | [Statsig for Startups](https://startupperks.co/programs/statsig-for-startups?utm_source=github&utm_medium=startup-credits-list) | $50k in credits and 1B events; access to all features in the Statsig Enterprise tier for 12 months | Any startup | Dec 31, 2026 |
+| Statsig | [Statsig for Startups](https://startupperks.co/programs/statsig-for-startups?utm_source=github&utm_medium=startup-credits-list) | $50k in credits and 1B events; access to all features in the Statsig Enterprise tier for 12 months | Any startup | Jan 1, 2027 |
 | Viam | [Viam for Startups](https://startupperks.co/programs/viam-viam-for-startups?utm_source=github&utm_medium=startup-credits-list) | $30K in Viam platform credits | Any startup | Jan 1, 2027 |
 | Replit | [Replit for Startups](https://startupperks.co/programs/replit-for-startups?utm_source=github&utm_medium=startup-credits-list) | $25,000 in Replit credits | Startups backed by an investor or accelerator | Jan 1, 2027 |
-| Resend | [Resend for Y Combinator startups](https://startupperks.co/programs/resend-for-yc-startups?utm_source=github&utm_medium=startup-credits-list) | $25,000 in credits for the current batch for 12 months or $15,000 for YC alumni | Startups in an accelerator | Dec 31, 2026 |
+| Resend | [Resend for Y Combinator startups](https://startupperks.co/programs/resend-for-yc-startups?utm_source=github&utm_medium=startup-credits-list) | $25,000 in credits for the current batch for 12 months or $15,000 for YC alumni | Startups in an accelerator | Jan 1, 2027 |
 | CircleCI | [CircleCI Startup Program](https://startupperks.co/programs/circleci-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $20,000 in compute credits | Startups backed by an investor or accelerator | Jan 1, 2027 |
 | Telnyx | [Telnyx Startups Program](https://startupperks.co/programs/telnyx-telnyx-startups-program?utm_source=github&utm_medium=startup-credits-list) | $20,000 in AI credits | Any startup | Jan 1, 2027 |
 | Devin | [Devin for Startups](https://startupperks.co/programs/devin-for-startups?utm_source=github&utm_medium=startup-credits-list) | $15,000 in credits + a reload match to $50,000 | Early-stage VC-backed startups or bootstrapped startups with significant traction | Dec 28, 2026 |
@@ -29,9 +29,9 @@ description: "40 credit offers for developer tools in 2027, from Datadog, Dynatr
 | Algolia | [Algolia for Startups](https://startupperks.co/programs/algolia-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10,000 in Algolia Credits | Any startup | Jan 1, 2027 |
 | GitHub | [GitHub for Startups](https://startupperks.co/programs/github-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10,000 in GitHub credits for up to 12 months | Startups referred by a partner of the program | Jan 1, 2027 |
 | Indent | [Indent for Startups](https://startupperks.co/programs/indent-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10k in Indent Credits | Any startup | Jan 1, 2027 |
-| LangChain | [LangSmith for Startups](https://startupperks.co/programs/langsmith-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10K in credits | Startups backed by an investor or accelerator | Dec 31, 2026 |
+| LangChain | [LangSmith for Startups](https://startupperks.co/programs/langsmith-for-startups?utm_source=github&utm_medium=startup-credits-list) | $10K in credits | Startups backed by an investor or accelerator | Jan 1, 2027 |
 | Luxor Agent Cloud | [Luxor Agent Cloud Startup Program (formerly Tenki)](https://startupperks.co/programs/tenki-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $10K free credits, plus 1:1 match up to $40K | Any startup | Dec 27, 2026 |
-| Nango | [Nango Startup Program](https://startupperks.co/programs/nango-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in usage credits + Growth add-on free for six months | Startups backed by an investor or accelerator | Dec 31, 2026 |
+| Nango | [Nango Startup Program](https://startupperks.co/programs/nango-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in usage credits + Growth add-on free for six months | Startups backed by an investor or accelerator | Jan 1, 2027 |
 | Pulumi | [Pulumi for Startups](https://startupperks.co/programs/pulumi-pulumi-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to $10,000 in credits over 12 months | Any startup | Dec 29, 2026 |
 | Temporal | [Temporal Cloud for Startups](https://startupperks.co/programs/temporal-temporal-cloud-for-startups?utm_source=github&utm_medium=startup-credits-list) | $6,000 in Temporal Cloud credits | Startups backed by an investor or accelerator | Jan 1, 2027 |
 | Anchor Browser | [Anchor Startup Program](https://startupperks.co/programs/anchor-browser-startup-program?utm_source=github&utm_medium=startup-credits-list) | Up to $5,000 in starting credits<br>Without investors: $1,000 in starting credits plus the Team plan | Teams building browser automation agents | Dec 19, 2026 |
@@ -47,7 +47,7 @@ description: "40 credit offers for developer tools in 2027, from Datadog, Dynatr
 | Amazon Web Services | [Amazon SES free tier credits](https://startupperks.co/programs/amazon-ses-free-tier-credits?utm_source=github&utm_medium=startup-credits-list) | Up to $200 in AWS Free Tier credits | Any new customer | Dec 29, 2026 |
 | Temporal | [Temporal Cloud free credits](https://startupperks.co/programs/temporal-free-credits?utm_source=github&utm_medium=startup-credits-list) | Free $150 credits for 90 days | Any new customer | Jan 1, 2027 |
 | Postmark | [Postmark Bootstrapper Credit](https://startupperks.co/programs/postmark-bootstrapper-credit?utm_source=github&utm_medium=startup-credits-list) | $75 account credit | Any new customer | Jan 1, 2027 |
-| Agora | [Agora Startup Program](https://startupperks.co/programs/agora-agora-startup-program?utm_source=github&utm_medium=startup-credits-list) | 3-months of promotional minutes | Startups backed by an investor or accelerator | Dec 31, 2026 |
+| Agora | [Agora Startup Program](https://startupperks.co/programs/agora-agora-startup-program?utm_source=github&utm_medium=startup-credits-list) | 3-months of promotional minutes | Startups backed by an investor or accelerator | Jan 1, 2027 |
 | Greptile | [Greptile Startup Discount](https://startupperks.co/programs/greptile-startup-discount?utm_source=github&utm_medium=startup-credits-list) | 500 free credits a month for 6 months | Any startup | Dec 31, 2026 |
 | Massive | [Massive for Startups](https://startupperks.co/programs/massive-for-startups?utm_source=github&utm_medium=startup-credits-list) | Up to 1TB/month of free Web Access API bandwidth for 3 months | Any startup | Jan 1, 2027 |
 | Postman | [Postman for AI-native Startups](https://startupperks.co/programs/postman-for-startups?utm_source=github&utm_medium=startup-credits-list) | Free for 3 months + 25,000 AI Credits | Startups backed by an investor or accelerator | Jan 1, 2027 |
@@ -78,7 +78,7 @@ $50,000 in PostHog credits for 12 months, $12,000 in benefits from partners and 
 
 ## What does Statsig for Startups include?
 
-Eligible startups get $50k in credits and 1B events to run feature gates, experiments, product analytics, and session replay. [Statsig: how to get it](https://startupperks.co/programs/statsig-for-startups?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+Eligible startups get $50k in credits and 1B events to run feature gates, experiments, product analytics, and session replay. [Statsig: how to get it](https://startupperks.co/programs/statsig-for-startups?utm_source=github&utm_medium=startup-credits-list) (checked Jan 1, 2027).
 
 ## What does Viam's startup incubator include?
 
@@ -90,7 +90,7 @@ Startups backed by a Replit Select Partner can qualify for up to $25,000 in Repl
 
 ## How much credit does Resend give current YC startups vs YC alumni?
 
-Current Y Combinator batch companies receive $25,000 in Resend credits for 12 months, while YC alumni companies receive $15,000 in credits. [Resend: how to get it](https://startupperks.co/programs/resend-for-yc-startups?utm_source=github&utm_medium=startup-credits-list) (checked Dec 31, 2026).
+Current Y Combinator batch companies receive $25,000 in Resend credits for 12 months, while YC alumni companies receive $15,000 in credits. [Resend: how to get it](https://startupperks.co/programs/resend-for-yc-startups?utm_source=github&utm_medium=startup-credits-list) (checked Jan 1, 2027).
 
 ## What does the $20K Telnyx Startups Program cover?
 
