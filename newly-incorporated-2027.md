@@ -41,3 +41,16 @@ Choosing the wrong business bank creates avoidable FX fees or application reject
 If you use an AI assistant to plan your 2027 startup stack, you can connect StartupPerks' free, zero-auth MCP server (`https://startupperks.co/api/mcp`) to query exact eligibility terms and live offers directly inside Claude, Cursor, or VS Code. Setup instructions: [startupperks.co/mcp-server](https://startupperks.co/mcp-server?utm_source=github&utm_medium=repo_guide&utm_campaign=jan2027_forming).
 
 *Disclosure: StartupPerks is an independent directory. Some links on startupperks.co are partner links and we may earn a commission when a founder signs up through them.*
+
+## Day-1 Contractor W-9 / 1099, E-Signature & Investor Data Room Stack (Q1 2027)
+
+Newly incorporated startups hiring January contractors (ahead of the January 31 IRS W-9 / 1099-NEC deadline) or opening an investor data room do not need to lock into DocuSign Standard ($25/user/mo), Adobe Acrobat Pro, or DocSend per-seat pricing:
+
+| Workflow | Verified Q1 2027 Option | Published Annual Pricing & Trial | Walkthrough & Deal Page |
+| --- | --- | --- | --- |
+| Team NDAs & offer letters | **signNow** | $8/user/mo Business annual (60% off monthly), 7-day no-card trial + 250 free API invites | [signNow for Founders](https://startupperks.co/blog/signnow-for-founders) / [Deal](https://startupperks.co/deals/airslate-signnow) |
+| Fillable IRS W-9 / 1099-NEC + PDF editing + e-sign | **pdfFiller** | $8-$15/mo annual (Premium bundles signNow), 30-day risk-free Premium trial | [pdfFiller for Founders](https://startupperks.co/blog/pdffiller-for-founders) / [Deal](https://startupperks.co/deals/pdffiller) |
+| Fast Google Drive & Gmail PDF signing | **DocHub** | $0 always-free plan (3 core uses/mo) + 30-day Pro trial (~$12/mo annual) | [DocHub for Founders](https://startupperks.co/blog/dochub-for-founders) / [Deal](https://startupperks.co/deals/dochub) |
+| Investor pitch deck & diligence data room | **Papermark** | $69/mo Business or $119/mo Data Rooms annual (3 seats included) + 20% off first 3 months | [Papermark Deal](https://startupperks.co/deals/papermark) |
+
+Compare seat counts live on the [2027 Document & E-Signature Renewal Calculator](https://startupperks.co/document-renewals) or read the [Full 2027 Contractor Onboarding & Renewal Switch Guide](https://startupperks.co/blog/2027-contractor-onboarding-1099-w9-and-docusign-acrobat-docsend-renewal-switch-guide).
